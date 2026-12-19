@@ -1,0 +1,3386 @@
+{
+  "version": 1,
+  "sources": {
+    "goh_root": "E:/SteamLibrary/steamapps/common/Call to Arms - Gates of Hell",
+    "vanilla_extracted_root": "",
+    "mods_root": "E:/SteamLibrary/steamapps/common/Call to Arms - Gates of Hell/mods",
+    "personal_mods": [],
+    "project_resource_root": "E:/SteamLibrary/steamapps/common/Call to Arms - Gates of Hell/mods/Pax_Ferrum",
+    "output_mode": "existing_mod",
+    "output_path": "E:/SteamLibrary/steamapps/common/Call to Arms - Gates of Hell/mods/Pax_Ferrum"
+  },
+  "faction": {
+    "faction_id": "fib",
+    "tag": "FIB",
+    "display_name": "fib",
+    "nationality": "fib",
+    "side": "fib",
+    "periods": [
+      "early",
+      "mid",
+      "late"
+    ],
+    "description": "",
+    "color": "#ffaa00",
+    "icon": "",
+    "portraits": [],
+    "reference_faction": "ger"
+  },
+  "breeds": [
+    {
+      "breed_id": "fib_rifleman",
+      "path": "mp/fib/early/fib_rifleman",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "rifleman"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "rifleman",
+        "role_label": "Fusilier",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_leader",
+      "path": "mp/fib/early/fib_leader",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "officer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "leader"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_km_officer_cap",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "leader",
+        "role_label": "Chef de squad",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_assault",
+      "path": "mp/fib/early/fib_assault",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "smg",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "assault"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "stg44",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "stg44 ammo",
+          "item_type": "ammo",
+          "quantity": 120,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "stg44",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "knife_ger",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "assault",
+        "role_label": "Assaut",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_machinegunner",
+      "path": "mp/fib/early/fib_machinegunner",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "mg",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "machinegunner"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "mg34_belt",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mgun_ger belt ammo",
+          "item_type": "ammo",
+          "quantity": 200,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "mg34_belt",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "machinegunner",
+        "role_label": "Mitrailleur",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_anti_tank",
+      "path": "mp/fib/early/fib_anti_tank",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "at",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "anti_tank"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "panzerfaust_60",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "panzerfaust60 ammo",
+          "item_type": "ammo",
+          "quantity": 6,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "panzerfaust_60",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "anti_tank",
+        "role_label": "Antichar",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_sniper",
+      "path": "mp/fib/early/fib_sniper",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "sniper"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98_scope",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 40,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98_scope",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "sniper",
+        "role_label": "Tireur de precision",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_grenadier",
+      "path": "mp/fib/early/fib_grenadier",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "grenade",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "grenadier"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98_grenade_launcher",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "k98_grenade he ammo",
+          "item_type": "ammo",
+          "quantity": 12,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98_grenade_launcher",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "grenadier",
+        "role_label": "Grenadier",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_radio_operator",
+      "path": "mp/fib/early/fib_radio_operator",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "radio",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "radio"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "german_radio",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "radio_operator",
+        "role_label": "Operateur radio",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_flamethrower",
+      "path": "mp/fib/early/fib_flamethrower",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "flame",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "flamethrower",
+        "assault"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "fmw_35_flame_thrower",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "flame_thrower ammo",
+          "item_type": "ammo",
+          "quantity": 120,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "fmw_35_flame_thrower",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "flamethrower",
+        "role_label": "Lance-flammes",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_at_miner",
+      "path": "mp/fib/early/fib_at_miner",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "engineer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "engineer",
+        "anti_tank",
+        "miner"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mine_detector",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "dynamite_ger_x3",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "at_miner",
+        "role_label": "Mineur antichar",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_engineer",
+      "path": "mp/fib/early/fib_engineer",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "engineer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "engineer"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "repair_kit",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "engineer",
+        "role_label": "Ingenieur",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_medic",
+      "path": "mp/fib/early/fib_medic",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "medic",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "medic"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_m40_helmet_medic",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 6,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "medic",
+        "role_label": "Medecin",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_tankman",
+      "path": "mp/fib/early/fib_tankman",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "crew",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "crew",
+        "tankman"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_crusher_cap_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "luger",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "pistol ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "luger",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "tankman",
+        "role_label": "Tankiste",
+        "generated_default": true
+      }
+    },
+    {
+      "breed_id": "fib_crew",
+      "path": "mp/fib/early/fib_crew",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43_rfl_2",
+      "portrait": "ger_regular",
+      "icon": "crew",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "crew"
+      ],
+      "nationality": "fib",
+      "helmet": "ger_crusher_cap_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "luger",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "pistol ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "luger",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_ger",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "crew",
+        "role_label": "Equipage",
+        "generated_default": true
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "ford_3ton_ammo",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Supply",
+      "period": "early",
+      "role": "",
+      "cost": 120.0,
+      "level": "lvl1",
+      "crew_count": 2,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_bbk_1_a_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_b_20mm_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_c_30mm_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_d_flame_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_mg_casema_39b81d_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_mg_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_3_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_bt_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Light tank",
+      "period": "early",
+      "role": "",
+      "cost": 180.0,
+      "level": "lvl2",
+      "crew_count": 2,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_2_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Medium tank",
+      "period": "early",
+      "role": "",
+      "cost": 270.0,
+      "level": "lvl3",
+      "crew_count": 4,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_m11_39_a_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Tank destroyer",
+      "period": "early",
+      "role": "",
+      "cost": 290.0,
+      "level": "lvl3",
+      "crew_count": 4,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_m11_39_b_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Tank destroyer",
+      "period": "early",
+      "role": "",
+      "cost": 290.0,
+      "level": "lvl3",
+      "crew_count": 4,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_e_aa_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "AA vehicle",
+      "period": "early",
+      "role": "",
+      "cost": 250.0,
+      "level": "lvl2",
+      "crew_count": 4,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "20mm_flak30",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "AA vehicle",
+      "period": "early",
+      "role": "",
+      "cost": 250.0,
+      "level": "lvl2",
+      "crew_count": 4,
+      "commander_count": 1,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_at_gun_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "AT gun",
+      "period": "early",
+      "role": "",
+      "cost": 145.0,
+      "level": "lvl2",
+      "crew_count": 5,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "37mm_pak36",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "AT gun",
+      "period": "early",
+      "role": "",
+      "cost": 145.0,
+      "level": "lvl2",
+      "crew_count": 5,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "105mm_m2a1",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Artillery",
+      "period": "early",
+      "role": "",
+      "cost": 265.0,
+      "level": "lvl3",
+      "crew_count": 5,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "122mm_m1910",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Artillery",
+      "period": "early",
+      "role": "",
+      "cost": 265.0,
+      "level": "lvl3",
+      "crew_count": 5,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "81mm_m1",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Artillery",
+      "period": "early",
+      "role": "",
+      "cost": 265.0,
+      "level": "lvl3",
+      "crew_count": 5,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "maxim_m1910_30",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Artillery",
+      "period": "early",
+      "role": "",
+      "cost": 265.0,
+      "level": "lvl3",
+      "crew_count": 5,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_qg_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "Other",
+      "period": "early",
+      "role": "",
+      "cost": 120.0,
+      "level": "lvl1",
+      "crew_count": 2,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "bmw_r71",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Other",
+      "period": "early",
+      "role": "",
+      "cost": 120.0,
+      "level": "lvl1",
+      "crew_count": 2,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "ford_3ton",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Other",
+      "period": "early",
+      "role": "",
+      "cost": 120.0,
+      "level": "lvl1",
+      "crew_count": 2,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "ford_v3000_eng",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Other",
+      "period": "early",
+      "role": "",
+      "cost": 120.0,
+      "level": "lvl1",
+      "crew_count": 2,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "inf_crate_usa",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "Other",
+      "period": "early",
+      "role": "",
+      "cost": 120.0,
+      "level": "lvl1",
+      "crew_count": 2,
+      "commander_count": 0,
+      "passenger_count": 0
+    }
+  ],
+  "squads": [
+    {
+      "squad_id": "fib_rifle_squad",
+      "display_name": "Rifle Squad",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 6
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_engineer_team",
+      "display_name": "Engineer Team",
+      "period": "early",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_at_miner",
+          "count": 3
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_support_squad",
+      "display_name": "Support Squad",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 4
+        },
+        {
+          "breed_id": "fib_medic",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_assault_squad",
+      "display_name": "Assault Squad",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 5
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_at_team",
+      "display_name": "Equipe antichar",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 90,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_anti_tank",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 3
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "generated_default"
+      ]
+    },
+    {
+      "squad_id": "fib_at_miner_team",
+      "display_name": "Demolition Team",
+      "period": "early",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_at_miner",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_at_miner",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_sniper_team",
+      "display_name": "Sniper Team",
+      "period": "early",
+      "category": "recon",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_sniper",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_grenadier_team",
+      "display_name": "Equipe de grenadiers",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 105,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_grenadier",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 3
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "generated_default"
+      ]
+    },
+    {
+      "squad_id": "fib_radio_team",
+      "display_name": "Radio Team",
+      "period": "early",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_radio_operator",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_flamethrower_team",
+      "display_name": "Equipe lance-flammes",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 3,
+      "max_stage": 99,
+      "cost": 130,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_flamethrower",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "generated_default"
+      ]
+    },
+    {
+      "squad_id": "fib_crew_team",
+      "display_name": "Equipage de vehicule",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 45,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_crew",
+          "count": 4
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "generated_default"
+      ]
+    },
+    {
+      "squad_id": "fib_tank_crew",
+      "display_name": "Equipage de char",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 60,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "generated_default"
+      ]
+    },
+    {
+      "squad_id": "fib_anti_tank_squad",
+      "display_name": "Anti-Tank Squad",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_anti_tank",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_at_miner",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 3
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_recon_squad",
+      "display_name": "Recon Squad",
+      "period": "early",
+      "category": "inf2",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_sniper",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_medic_team",
+      "display_name": "Medic Team",
+      "period": "early",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_medic",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "quick_multiplayer"
+      ]
+    },
+    {
+      "squad_id": "fib_ford_3ton_ammo",
+      "display_name": "ford_3ton_ammo",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "ford_3ton_ammo"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Supply"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_bbk_1_a_native_playable",
+      "display_name": "s2g_bbk_1_a_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_bbk_1_a_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_b_20mm_native_playable",
+      "display_name": "s2g_spr_1_b_20mm_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_b_20mm_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_c_30mm_native_playable",
+      "display_name": "s2g_spr_1_c_30mm_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_c_30mm_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_d_flame_native_playable",
+      "display_name": "s2g_spr_1_d_flame_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_d_flame_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_mg_casema_39b81d_playable",
+      "display_name": "s2g_spr_1_mg_casema_39b81d_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_mg_casema_39b81d_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_mg_native_playable",
+      "display_name": "s2g_spr_1_mg_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_mg_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_3_native_playable",
+      "display_name": "s2g_spr_3_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_3_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_bt_native_playable",
+      "display_name": "s2g_spr_bt_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_bt_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Light tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_2_native_playable",
+      "display_name": "s2g_spr_2_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 3
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_2_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Medium tank"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_m11_39_a_native_playable",
+      "display_name": "s2g_spr_m11_39_a_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 3
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_m11_39_a_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Tank destroyer"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_m11_39_b_native_playable",
+      "display_name": "s2g_spr_m11_39_b_native_playable",
+      "period": "early",
+      "category": "tank",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 3
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_m11_39_b_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Tank destroyer"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_e_aa_native_playable",
+      "display_name": "s2g_spr_1_e_aa_native_playable",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 3
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_e_aa_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "AA vehicle"
+      ]
+    },
+    {
+      "squad_id": "fib_20mm_flak30",
+      "display_name": "20mm_flak30",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_tankman",
+          "count": 3
+        }
+      ],
+      "vehicles": [
+        "20mm_flak30"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "AA vehicle"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_at_gun_native_playable",
+      "display_name": "s2g_spr_1_at_gun_native_playable",
+      "period": "early",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_at_gun_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "AT gun"
+      ]
+    },
+    {
+      "squad_id": "fib_37mm_pak36",
+      "display_name": "37mm_pak36",
+      "period": "early",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "37mm_pak36"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "AT gun"
+      ]
+    },
+    {
+      "squad_id": "fib_105mm_m2a1",
+      "display_name": "105mm_m2a1",
+      "period": "early",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "105mm_m2a1"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Artillery"
+      ]
+    },
+    {
+      "squad_id": "fib_122mm_m1910",
+      "display_name": "122mm_m1910",
+      "period": "early",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "122mm_m1910"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Artillery"
+      ]
+    },
+    {
+      "squad_id": "fib_81mm_m1",
+      "display_name": "81mm_m1",
+      "period": "early",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "81mm_m1"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Artillery"
+      ]
+    },
+    {
+      "squad_id": "fib_maxim_m1910_30",
+      "display_name": "maxim_m1910_30",
+      "period": "early",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "maxim_m1910_30"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Artillery"
+      ]
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_qg_native_playable",
+      "display_name": "s2g_spr_1_qg_native_playable",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_qg_native_playable"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Other"
+      ]
+    },
+    {
+      "squad_id": "fib_bmw_r71",
+      "display_name": "bmw_r71",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "bmw_r71"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Other"
+      ]
+    },
+    {
+      "squad_id": "fib_ford_3ton",
+      "display_name": "ford_3ton",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "ford_3ton"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Other"
+      ]
+    },
+    {
+      "squad_id": "fib_ford_v3000_eng",
+      "display_name": "ford_v3000_eng",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "ford_v3000_eng"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Other"
+      ]
+    },
+    {
+      "squad_id": "fib_inf_crate_usa",
+      "display_name": "inf_crate_usa",
+      "period": "early",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "inf_crate_usa"
+      ],
+      "tags": [
+        "quick_multiplayer",
+        "Other"
+      ]
+    }
+  ],
+  "multiplayer": [
+    {
+      "squad_id": "fib_rifle_squad",
+      "category": "inf1",
+      "period": "early",
+      "cost": 145.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_engineer_team",
+      "category": "support",
+      "period": "early",
+      "cost": 110.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_support_squad",
+      "category": "inf2",
+      "period": "early",
+      "cost": 155.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_assault_squad",
+      "category": "inf2",
+      "period": "early",
+      "cost": 165.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_at_team",
+      "category": "inf2",
+      "period": "early",
+      "cost": 90.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_at_miner_team",
+      "category": "support",
+      "period": "early",
+      "cost": 110.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_sniper_team",
+      "category": "recon",
+      "period": "early",
+      "cost": 60.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_grenadier_team",
+      "category": "inf2",
+      "period": "early",
+      "cost": 105.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_radio_team",
+      "category": "support",
+      "period": "early",
+      "cost": 60.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_flamethrower_team",
+      "category": "inf2",
+      "period": "early",
+      "cost": 130.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_crew_team",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 45.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_tank_crew",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 60.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_anti_tank_squad",
+      "category": "inf2",
+      "period": "early",
+      "cost": 155.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_recon_squad",
+      "category": "inf2",
+      "period": "early",
+      "cost": 115.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_medic_team",
+      "category": "support",
+      "period": "early",
+      "cost": 40.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_ford_3ton_ammo",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_bbk_1_a_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_b_20mm_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_c_30mm_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_d_flame_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_mg_casema_39b81d_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_mg_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_3_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_bt_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 180.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_2_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 270.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_m11_39_a_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 290.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_m11_39_b_native_playable",
+      "category": "tank",
+      "period": "early",
+      "cost": 290.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_e_aa_native_playable",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_20mm_flak30",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_at_gun_native_playable",
+      "category": "empl",
+      "period": "early",
+      "cost": 145.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_37mm_pak36",
+      "category": "empl",
+      "period": "early",
+      "cost": 145.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_105mm_m2a1",
+      "category": "empl",
+      "period": "early",
+      "cost": 265.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_122mm_m1910",
+      "category": "empl",
+      "period": "early",
+      "cost": 265.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_81mm_m1",
+      "category": "empl",
+      "period": "early",
+      "cost": 265.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_maxim_m1910_30",
+      "category": "empl",
+      "period": "early",
+      "cost": 265.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_s2g_spr_1_qg_native_playable",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_bmw_r71",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_ford_3ton",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_ford_v3000_eng",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_inf_crate_usa",
+      "category": "vehicle",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    }
+  ],
+  "conquest": [
+    {
+      "squad_id": "fib_rifle_squad",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 110,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_engineer_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 75,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_support_squad",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 100,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_assault_squad",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 130,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_at_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 90,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_at_miner_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 95,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_sniper_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 85,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_grenadier_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 105,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_radio_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 100,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_flamethrower_team",
+      "category": "inf2",
+      "period": "early",
+      "min_stage": 3,
+      "max_stage": 99,
+      "cost": 130,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_crew_team",
+      "category": "vehicle",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 45,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fib_tank_crew",
+      "category": "vehicle",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 60,
+      "raw_options": "",
+      "raw_entry": ""
+    }
+  ],
+  "research": [
+    {
+      "node_id": "fib_rifle_squad",
+      "unlock_id": "fib_rifle_squad(fib)",
+      "costs": 1,
+      "prerequisites": [],
+      "x": 0,
+      "y": 2,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_engineer_team",
+      "unlock_id": "fib_engineer_team(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 2,
+      "y": 3,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_support_squad",
+      "unlock_id": "fib_support_squad(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 4,
+      "y": 2,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_assault_squad",
+      "unlock_id": "fib_assault_squad(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 6,
+      "y": 3,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_at_team",
+      "unlock_id": "fib_at_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 8,
+      "y": 2,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_at_miner_team",
+      "unlock_id": "fib_at_miner_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_engineer_team(fib)"
+      ],
+      "x": 10,
+      "y": 3,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_sniper_team",
+      "unlock_id": "fib_sniper_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 12,
+      "y": 2,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_grenadier_team",
+      "unlock_id": "fib_grenadier_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 14,
+      "y": 3,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_radio_team",
+      "unlock_id": "fib_radio_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_support_squad(fib)"
+      ],
+      "x": 16,
+      "y": 2,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_flamethrower_team",
+      "unlock_id": "fib_flamethrower_team(fib)",
+      "costs": 3,
+      "prerequisites": [
+        "fib_assault_squad(fib)"
+      ],
+      "x": 18,
+      "y": 3,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_crew_team",
+      "unlock_id": "fib_crew_team(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 20,
+      "y": 2,
+      "raw_entry": ""
+    },
+    {
+      "node_id": "fib_tank_crew",
+      "unlock_id": "fib_tank_crew(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_crew_team(fib)"
+      ],
+      "x": 22,
+      "y": 3,
+      "raw_entry": ""
+    }
+  ],
+  "localization": [
+    {
+      "context": "desc/human/mp/fib/early/fib_anti_tank",
+      "english": "Antichar",
+      "french": "Antichar"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_assault",
+      "english": "Assaut",
+      "french": "Assaut"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_at_miner",
+      "english": "Mineur antichar",
+      "french": "Mineur antichar"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_crew",
+      "english": "Equipage",
+      "french": "Equipage"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_engineer",
+      "english": "Ingenieur",
+      "french": "Ingenieur"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_flamethrower",
+      "english": "Lance-flammes",
+      "french": "Lance-flammes"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_grenadier",
+      "english": "Grenadier",
+      "french": "Grenadier"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_leader",
+      "english": "Chef de squad",
+      "french": "Chef de squad"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_machinegunner",
+      "english": "Mitrailleur",
+      "french": "Mitrailleur"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_medic",
+      "english": "Medecin",
+      "french": "Medecin"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_radio_operator",
+      "english": "Operateur radio",
+      "french": "Operateur radio"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_rifleman",
+      "english": "Fusilier",
+      "french": "Fusilier"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_sniper",
+      "english": "Tireur de precision",
+      "french": "Tireur de precision"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_tankman",
+      "english": "Tankiste",
+      "french": "Tankiste"
+    },
+    {
+      "context": "desc/squad/fib_105mm_m2a1(fib)",
+      "english": "105mm_m2a1",
+      "french": "105mm_m2a1"
+    },
+    {
+      "context": "desc/squad/fib_122mm_m1910(fib)",
+      "english": "122mm_m1910",
+      "french": "122mm_m1910"
+    },
+    {
+      "context": "desc/squad/fib_20mm_flak30(fib)",
+      "english": "20mm_flak30",
+      "french": "20mm_flak30"
+    },
+    {
+      "context": "desc/squad/fib_37mm_pak36(fib)",
+      "english": "37mm_pak36",
+      "french": "37mm_pak36"
+    },
+    {
+      "context": "desc/squad/fib_81mm_m1(fib)",
+      "english": "81mm_m1",
+      "french": "81mm_m1"
+    },
+    {
+      "context": "desc/squad/fib_anti_tank_squad(fib)",
+      "english": "Anti-Tank Squad",
+      "french": "Anti-Tank Squad"
+    },
+    {
+      "context": "desc/squad/fib_assault_squad(fib)",
+      "english": "Groupe d'assaut",
+      "french": "Groupe d'assaut"
+    },
+    {
+      "context": "desc/squad/fib_at_miner_team(fib)",
+      "english": "Equipe de mines antichar",
+      "french": "Equipe de mines antichar"
+    },
+    {
+      "context": "desc/squad/fib_at_team(fib)",
+      "english": "Equipe antichar",
+      "french": "Equipe antichar"
+    },
+    {
+      "context": "desc/squad/fib_bmw_r71(fib)",
+      "english": "bmw_r71",
+      "french": "bmw_r71"
+    },
+    {
+      "context": "desc/squad/fib_crew_team(fib)",
+      "english": "Equipage de vehicule",
+      "french": "Equipage de vehicule"
+    },
+    {
+      "context": "desc/squad/fib_engineer_team(fib)",
+      "english": "Equipe d'ingenieurs",
+      "french": "Equipe d'ingenieurs"
+    },
+    {
+      "context": "desc/squad/fib_flamethrower_team(fib)",
+      "english": "Equipe lance-flammes",
+      "french": "Equipe lance-flammes"
+    },
+    {
+      "context": "desc/squad/fib_ford_3ton(fib)",
+      "english": "ford_3ton",
+      "french": "ford_3ton"
+    },
+    {
+      "context": "desc/squad/fib_ford_3ton_ammo(fib)",
+      "english": "ford_3ton_ammo",
+      "french": "ford_3ton_ammo"
+    },
+    {
+      "context": "desc/squad/fib_ford_v3000_eng(fib)",
+      "english": "ford_v3000_eng",
+      "french": "ford_v3000_eng"
+    },
+    {
+      "context": "desc/squad/fib_grenadier_team(fib)",
+      "english": "Equipe de grenadiers",
+      "french": "Equipe de grenadiers"
+    },
+    {
+      "context": "desc/squad/fib_inf_crate_usa(fib)",
+      "english": "inf_crate_usa",
+      "french": "inf_crate_usa"
+    },
+    {
+      "context": "desc/squad/fib_maxim_m1910_30(fib)",
+      "english": "maxim_m1910_30",
+      "french": "maxim_m1910_30"
+    },
+    {
+      "context": "desc/squad/fib_medic_team(fib)",
+      "english": "Medic Team",
+      "french": "Medic Team"
+    },
+    {
+      "context": "desc/squad/fib_radio_team(fib)",
+      "english": "Equipe de commandement radio",
+      "french": "Equipe de commandement radio"
+    },
+    {
+      "context": "desc/squad/fib_recon_squad(fib)",
+      "english": "Recon Squad",
+      "french": "Recon Squad"
+    },
+    {
+      "context": "desc/squad/fib_rifle_squad(fib)",
+      "english": "Groupe de fusiliers",
+      "french": "Groupe de fusiliers"
+    },
+    {
+      "context": "desc/squad/fib_s2g_bbk_1_a_native_playable(fib)",
+      "english": "s2g_bbk_1_a_native_playable",
+      "french": "s2g_bbk_1_a_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_at_gun_native_playable(fib)",
+      "english": "s2g_spr_1_at_gun_native_playable",
+      "french": "s2g_spr_1_at_gun_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_b_20mm_native_playable(fib)",
+      "english": "s2g_spr_1_b_20mm_native_playable",
+      "french": "s2g_spr_1_b_20mm_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_c_30mm_native_playable(fib)",
+      "english": "s2g_spr_1_c_30mm_native_playable",
+      "french": "s2g_spr_1_c_30mm_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_d_flame_native_playable(fib)",
+      "english": "s2g_spr_1_d_flame_native_playable",
+      "french": "s2g_spr_1_d_flame_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_e_aa_native_playable(fib)",
+      "english": "s2g_spr_1_e_aa_native_playable",
+      "french": "s2g_spr_1_e_aa_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_mg_casema_39b81d_playable(fib)",
+      "english": "s2g_spr_1_mg_casema_39b81d_playable",
+      "french": "s2g_spr_1_mg_casema_39b81d_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_mg_native_playable(fib)",
+      "english": "s2g_spr_1_mg_native_playable",
+      "french": "s2g_spr_1_mg_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_1_qg_native_playable(fib)",
+      "english": "s2g_spr_1_qg_native_playable",
+      "french": "s2g_spr_1_qg_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_2_native_playable(fib)",
+      "english": "s2g_spr_2_native_playable",
+      "french": "s2g_spr_2_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_3_native_playable(fib)",
+      "english": "s2g_spr_3_native_playable",
+      "french": "s2g_spr_3_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_bt_native_playable(fib)",
+      "english": "s2g_spr_bt_native_playable",
+      "french": "s2g_spr_bt_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_m11_39_a_native_playable(fib)",
+      "english": "s2g_spr_m11_39_a_native_playable",
+      "french": "s2g_spr_m11_39_a_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_s2g_spr_m11_39_b_native_playable(fib)",
+      "english": "s2g_spr_m11_39_b_native_playable",
+      "french": "s2g_spr_m11_39_b_native_playable"
+    },
+    {
+      "context": "desc/squad/fib_sniper_team(fib)",
+      "english": "Equipe de tireurs de precision",
+      "french": "Equipe de tireurs de precision"
+    },
+    {
+      "context": "desc/squad/fib_support_squad(fib)",
+      "english": "Groupe de soutien",
+      "french": "Groupe de soutien"
+    },
+    {
+      "context": "desc/squad/fib_tank_crew(fib)",
+      "english": "Equipage de char",
+      "french": "Equipage de char"
+    },
+    {
+      "context": "mp/army/fib",
+      "english": "fib",
+      "french": "fib"
+    },
+    {
+      "context": "mp/army/new_faction",
+      "english": "Nouvelle faction",
+      "french": "Nouvelle faction"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_allround",
+      "english": "All-Round",
+      "french": "All-Round"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_defensive",
+      "english": "Defensive",
+      "french": "Defensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_irregular",
+      "english": "Irregular",
+      "french": "Irregular"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_offensive",
+      "english": "Offensive",
+      "french": "Offensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_support",
+      "english": "Support",
+      "french": "Support"
+    },
+    {
+      "context": "mp/lobby/doctrine/late_fib_allround",
+      "english": "All-Round",
+      "french": "All-Round"
+    },
+    {
+      "context": "mp/lobby/doctrine/late_fib_defensive",
+      "english": "Defensive",
+      "french": "Defensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/late_fib_irregular",
+      "english": "Irregular",
+      "french": "Irregular"
+    },
+    {
+      "context": "mp/lobby/doctrine/late_fib_offensive",
+      "english": "Offensive",
+      "french": "Offensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/late_fib_support",
+      "english": "Support",
+      "french": "Support"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fib_allround",
+      "english": "All-Round",
+      "french": "All-Round"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fib_defensive",
+      "english": "Defensive",
+      "french": "Defensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fib_irregular",
+      "english": "Irregular",
+      "french": "Irregular"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fib_offensive",
+      "english": "Offensive",
+      "french": "Offensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fib_support",
+      "english": "Support",
+      "french": "Support"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_new_faction_allround",
+      "english": "All-Round",
+      "french": "All-Round"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_new_faction_defensive",
+      "english": "Defensive",
+      "french": "Defensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_new_faction_irregular",
+      "english": "Irregular",
+      "french": "Irregular"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_new_faction_offensive",
+      "english": "Offensive",
+      "french": "Offensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_new_faction_support",
+      "english": "Support",
+      "french": "Support"
+    }
+  ],
+  "manual_weapon_ammo_links": {},
+  "resource_category_overrides": {},
+  "quick_multiplayer_templates": {
+    "fib_early": {
+      "faction_id": "fib",
+      "period": "early",
+      "roster_name": "fib_early_quick",
+      "allowed_origins": [
+        "Vanilla",
+        "Mod personnel",
+        "Cree dans le projet"
+      ],
+      "period_filter": "exact",
+      "min_period": "early",
+      "max_period": "early",
+      "include_unknown_period": true,
+      "selected_breed_ids": [
+        "fib_rifleman",
+        "fib_leader",
+        "fib_assault",
+        "fib_machinegunner",
+        "fib_anti_tank",
+        "fib_sniper",
+        "fib_grenadier",
+        "fib_radio_operator",
+        "fib_flamethrower",
+        "fib_at_miner",
+        "fib_engineer",
+        "fib_medic",
+        "fib_tankman",
+        "fib_crew"
+      ],
+      "selected_unit_ids": [
+        "105mm_m2a1",
+        "122mm_m1910",
+        "20mm_flak30",
+        "37mm_pak36",
+        "81mm_m1",
+        "bmw_r71",
+        "ford_3ton",
+        "ford_3ton_ammo",
+        "ford_v3000_eng",
+        "inf_crate_usa",
+        "maxim_m1910_30",
+        "s2g_bbk_1_a_native_playable",
+        "s2g_spr_1_at_gun_native_playable",
+        "s2g_spr_1_b_20mm_native_playable",
+        "s2g_spr_1_c_30mm_native_playable",
+        "s2g_spr_1_d_flame_native_playable",
+        "s2g_spr_1_e_aa_native_playable",
+        "s2g_spr_1_mg_casema_39b81d_playable",
+        "s2g_spr_1_mg_native_playable",
+        "s2g_spr_1_qg_native_playable",
+        "s2g_spr_2_native_playable",
+        "s2g_spr_3_native_playable",
+        "s2g_spr_bt_native_playable",
+        "s2g_spr_m11_39_a_native_playable",
+        "s2g_spr_m11_39_b_native_playable"
+      ],
+      "selected_categories": [],
+      "manual_costs": {
+        "105mm_m2a1": 265.0,
+        "122mm_m1910": 265.0,
+        "20mm_flak30": 250.0,
+        "37mm_pak36": 145.0,
+        "81mm_m1": 265.0,
+        "bmw_r71": 120.0,
+        "fib_anti_tank_squad": 155.0,
+        "fib_assault_squad": 165.0,
+        "fib_at_miner_team": 110.0,
+        "fib_engineer_team": 110.0,
+        "fib_medic_team": 40.0,
+        "fib_radio_team": 60.0,
+        "fib_recon_squad": 115.0,
+        "fib_rifle_squad": 145.0,
+        "fib_sniper_team": 60.0,
+        "fib_support_squad": 155.0,
+        "ford_3ton": 120.0,
+        "ford_3ton_ammo": 120.0,
+        "ford_v3000_eng": 120.0,
+        "inf_crate_usa": 120.0,
+        "maxim_m1910_30": 265.0,
+        "s2g_bbk_1_a_native_playable": 180.0,
+        "s2g_spr_1_at_gun_native_playable": 145.0,
+        "s2g_spr_1_b_20mm_native_playable": 180.0,
+        "s2g_spr_1_c_30mm_native_playable": 180.0,
+        "s2g_spr_1_d_flame_native_playable": 180.0,
+        "s2g_spr_1_e_aa_native_playable": 250.0,
+        "s2g_spr_1_mg_casema_39b81d_playable": 180.0,
+        "s2g_spr_1_mg_native_playable": 180.0,
+        "s2g_spr_1_qg_native_playable": 120.0,
+        "s2g_spr_2_native_playable": 270.0,
+        "s2g_spr_3_native_playable": 180.0,
+        "s2g_spr_bt_native_playable": 180.0,
+        "s2g_spr_m11_39_a_native_playable": 290.0,
+        "s2g_spr_m11_39_b_native_playable": 290.0
+      },
+      "locked_costs": [],
+      "existing_roster_mode": "merge",
+      "template_name": "fib_early",
+      "last_costs": {
+        "fib_rifle_squad": 145.0,
+        "fib_assault_squad": 165.0,
+        "fib_support_squad": 155.0,
+        "fib_anti_tank_squad": 155.0,
+        "fib_recon_squad": 115.0,
+        "fib_medic_team": 40.0,
+        "fib_engineer_team": 110.0,
+        "fib_at_miner_team": 110.0,
+        "fib_sniper_team": 60.0,
+        "fib_radio_team": 60.0,
+        "ford_3ton_ammo": 120.0,
+        "s2g_bbk_1_a_native_playable": 180.0,
+        "s2g_spr_1_b_20mm_native_playable": 180.0,
+        "s2g_spr_1_c_30mm_native_playable": 180.0,
+        "s2g_spr_1_d_flame_native_playable": 180.0,
+        "s2g_spr_1_mg_casema_39b81d_playable": 180.0,
+        "s2g_spr_1_mg_native_playable": 180.0,
+        "s2g_spr_3_native_playable": 180.0,
+        "s2g_spr_bt_native_playable": 180.0,
+        "s2g_spr_2_native_playable": 270.0,
+        "s2g_spr_m11_39_a_native_playable": 290.0,
+        "s2g_spr_m11_39_b_native_playable": 290.0,
+        "s2g_spr_1_e_aa_native_playable": 250.0,
+        "20mm_flak30": 250.0,
+        "s2g_spr_1_at_gun_native_playable": 145.0,
+        "37mm_pak36": 145.0,
+        "105mm_m2a1": 265.0,
+        "122mm_m1910": 265.0,
+        "81mm_m1": 265.0,
+        "maxim_m1910_30": 265.0,
+        "s2g_spr_1_qg_native_playable": 120.0,
+        "bmw_r71": 120.0,
+        "ford_3ton": 120.0,
+        "ford_v3000_eng": 120.0,
+        "inf_crate_usa": 120.0
+      },
+      "last_units": [
+        "ford_3ton_ammo",
+        "s2g_bbk_1_a_native_playable",
+        "s2g_spr_1_b_20mm_native_playable",
+        "s2g_spr_1_c_30mm_native_playable",
+        "s2g_spr_1_d_flame_native_playable",
+        "s2g_spr_1_mg_casema_39b81d_playable",
+        "s2g_spr_1_mg_native_playable",
+        "s2g_spr_3_native_playable",
+        "s2g_spr_bt_native_playable",
+        "s2g_spr_2_native_playable",
+        "s2g_spr_m11_39_a_native_playable",
+        "s2g_spr_m11_39_b_native_playable",
+        "s2g_spr_1_e_aa_native_playable",
+        "20mm_flak30",
+        "s2g_spr_1_at_gun_native_playable",
+        "37mm_pak36",
+        "105mm_m2a1",
+        "122mm_m1910",
+        "81mm_m1",
+        "maxim_m1910_30",
+        "s2g_spr_1_qg_native_playable",
+        "bmw_r71",
+        "ford_3ton",
+        "ford_v3000_eng",
+        "inf_crate_usa"
+      ]
+    }
+  },
+  "export_options": {
+    "integrate_custom_resources": false,
+    "create_backups": true,
+    "write_preview_first": true
+  },
+  "export_path": ""
+}

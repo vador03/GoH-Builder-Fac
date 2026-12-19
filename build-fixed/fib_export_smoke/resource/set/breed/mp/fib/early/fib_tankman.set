@@ -1,0 +1,25 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "crew"}
+	{icon_priority 0}
+	{tags "soldier crew tankman"}
+	{nationality fib}
+	{armors
+		{head uk_beret_pol_tank}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "webley_mk4" filled}
+		{item "eng_revolver_clip_45 ammo" 30}
+		{item "bandage_eng" 2}
+		{in_hands 0}
+	}
+}

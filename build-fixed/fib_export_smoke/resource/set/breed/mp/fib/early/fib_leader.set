@@ -1,0 +1,25 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "officer"}
+	{icon_priority 0}
+	{tags "soldier leader"}
+	{nationality fib}
+	{armors
+		{head uk_peaked_cap_inf}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "20mm_polsten" filled}
+		{item "bulleteng_20_auto ap ammo" 60}
+		{item "bandage_eng" 2}
+		{in_hands 0}
+	}
+}

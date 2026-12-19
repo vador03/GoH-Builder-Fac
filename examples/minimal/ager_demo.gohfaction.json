@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "sources": {
+    "goh_root": "",
+    "vanilla_extracted_root": "",
+    "mods_root": "",
+    "personal_mods": [],
+    "project_resource_root": "",
+    "output_mode": "new_mod",
+    "output_path": "exports/ager_demo"
+  },
+  "faction": {
+    "faction_id": "ager",
+    "tag": "AGER",
+    "display_name": "AGER",
+    "nationality": "ger",
+    "side": "ger",
+    "periods": [
+      "mid"
+    ],
+    "description": "Faction minimale d'exemple generee par GoH Faction Builder.",
+    "color": "#506070",
+    "icon": "",
+    "portraits": [],
+    "reference_faction": "ger"
+  },
+  "breeds": [
+    {
+      "breed_id": "ager_rifleman",
+      "path": "mp/ager/mid/ager_rifleman",
+      "behaviour": "soldier",
+      "skin": "ger_heer_43",
+      "portrait": "ger_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier"
+      ],
+      "nationality": "ger",
+      "helmet": "ger_stalhelm_m39_var1",
+      "armor": "",
+      "perks": [
+        "rifle_skill_rank_2",
+        "tier2_standard"
+      ],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "k98",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_ger clip ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": 5.0,
+          "filled": false,
+          "compatible_with": "k98",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {}
+    }
+  ],
+  "vehicles": [],
+  "squads": [
+    {
+      "squad_id": "squad_ager_rifle",
+      "display_name": "Groupe AGER",
+      "period": "mid",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 80.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "ager_rifleman",
+          "count": 8
+        }
+      ],
+      "vehicles": [],
+      "tags": []
+    }
+  ],
+  "multiplayer": [
+    {
+      "squad_id": "squad_ager_rifle",
+      "category": "inf1",
+      "period": "mid",
+      "cost": 80.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": ""
+    }
+  ],
+  "conquest": [
+    {
+      "squad_id": "squad_ager_rifle",
+      "category": "inf1",
+      "period": "mid",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 80.0,
+      "raw_options": ""
+    }
+  ],
+  "research": [
+    {
+      "node_id": "squad_ager_rifle",
+      "unlock_id": "squad_ager_rifle(ger)",
+      "costs": 1,
+      "prerequisites": [],
+      "x": 0,
+      "y": 2
+    }
+  ],
+  "localization": [
+    {
+      "context": "desc/squad/squad_ager_rifle(ger)",
+      "english": "AGER Rifle Squad",
+      "french": "Groupe de fusiliers AGER"
+    }
+  ],
+  "manual_weapon_ammo_links": {},
+  "export_options": {
+    "integrate_custom_resources": false,
+    "create_backups": true,
+    "write_preview_first": true
+  },
+  "export_path": ""
+}

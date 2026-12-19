@@ -1,0 +1,3677 @@
+{
+  "version": 1,
+  "sources": {
+    "goh_root": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell",
+    "vanilla_extracted_root": "",
+    "mods_root": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods",
+    "personal_mods": [
+      {
+        "name": "Pax_Ferrum",
+        "path": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\Pax_Ferrum",
+        "enabled": true
+      }
+    ],
+    "project_resource_root": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\Pax_Ferrum",
+    "output_mode": "existing_mod",
+    "output_path": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\Pax_Ferrum"
+  },
+  "faction": {
+    "faction_id": "fun",
+    "tag": "fun",
+    "display_name": "FUN",
+    "nationality": "usa",
+    "side": "usa",
+    "periods": [
+      "mid"
+    ],
+    "description": "fun all ",
+    "color": "#506070",
+    "icon": "",
+    "portraits": [],
+    "reference_faction": "eng"
+  },
+  "breeds": [
+    {
+      "breed_id": "fun_mid_rifleman",
+      "path": "mp/fun/mid/fun_mid_rifleman",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "rifleman",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_m1917",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "rifleman",
+        "role_label": "Fusilier",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_leader",
+      "path": "mp/fun/mid/fun_mid_leader",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen_cpl",
+      "portrait": "ger_regular",
+      "icon": "officer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "leader",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_peaked_cap_inf",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "mp28",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mp40 ammo",
+          "item_type": "ammo",
+          "quantity": 200,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "mp28",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "leader",
+        "role_label": "Chef de squad",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_assault",
+      "path": "mp/fun/mid/fun_mid_assault",
+      "behaviour": "soldier",
+      "skin": "uk_7ad_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "smg",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "assault",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "mp28",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mp40 ammo",
+          "item_type": "ammo",
+          "quantity": 200,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "mp28",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 4,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "knife_eng",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "assault",
+        "role_label": "Assaut",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_machinegunner",
+      "path": "mp/fun/mid/fun_mid_machinegunner",
+      "behaviour": "soldier",
+      "skin": "uk_para2_ms_bren",
+      "portrait": "ger_regular",
+      "icon": "mg",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "machinegunner",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "bar",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "machinegunner",
+        "role_label": "Mitrailleur",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_anti_tank",
+      "path": "mp/fun/mid/fun_mid_anti_tank",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "at",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "anti_tank",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "boys_mk1",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "atrifle_eng ap ammo",
+          "item_type": "ammo",
+          "quantity": 6,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "boys_mk1",
+          "manual": false
+        },
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_m1917",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "anti_tank",
+        "role_label": "Antichar",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_sniper",
+      "path": "mp/fun/mid/fun_mid_sniper",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "sniper",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_no4_mk1t",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_eng clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_no4_mk1t",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "sniper",
+        "role_label": "Tireur de precision",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_grenadier",
+      "path": "mp/fun/mid/fun_mid_grenadier",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "grenade",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "grenadier",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "svt40",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_rus clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "svt40",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 6,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "grenadier",
+        "role_label": "Grenadier",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_radio_operator",
+      "path": "mp/fun/mid/fun_mid_radio_operator",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "radio",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "radio",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_m1917",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_radio",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "radio_operator",
+        "role_label": "Operateur radio",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_flamethrower",
+      "path": "mp/fun/mid/fun_mid_flamethrower",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "flame",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "flamethrower",
+        "assault",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "mp28",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mp40 ammo",
+          "item_type": "ammo",
+          "quantity": 200,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "mp28",
+          "manual": false
+        },
+        {
+          "item_id": "enfield_no2_mk1",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_revolver_clip_38 ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_no2_mk1",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "flamethrower",
+        "role_label": "Lance-flammes",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_at_miner",
+      "path": "mp/fun/mid/fun_mid_at_miner",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "engineer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "engineer",
+        "anti_tank",
+        "miner",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_m1917",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mine_detector",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "dynamite_ger_x3",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "at_miner",
+        "role_label": "Mineur antichar",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_engineer",
+      "path": "mp/fun/mid/fun_mid_engineer",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "engineer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "engineer",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_m1917",
+          "manual": false
+        },
+        {
+          "item_id": "75mm_m6",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "repair_kit",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "engineer",
+        "role_label": "Ingenieur",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_medic",
+      "path": "mp/fun/mid/fun_mid_medic",
+      "behaviour": "soldier",
+      "skin": "uk_inf_ms_gen",
+      "portrait": "ger_regular",
+      "icon": "medic",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "medic",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_helm_brodie_medic",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 60,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_m1917",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 6,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "medic",
+        "role_label": "Medecin",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_tankman",
+      "path": "mp/fun/mid/fun_mid_tankman",
+      "behaviour": "soldier",
+      "skin": "uk_7ad_gen",
+      "portrait": "ger_regular",
+      "icon": "crew",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "crew",
+        "tankman",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_pol_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_no2_mk1",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_revolver_clip_38 ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_no2_mk1",
+          "manual": false
+        },
+        {
+          "item_id": "m1911",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "m1911_mag ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "m1911",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "tankman",
+        "role_label": "Tankiste",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    },
+    {
+      "breed_id": "fun_mid_crew",
+      "path": "mp/fun/mid/fun_mid_crew",
+      "behaviour": "soldier",
+      "skin": "uk_7ad_gen",
+      "portrait": "ger_regular",
+      "icon": "crew",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "crew",
+        "generated_skirmish"
+      ],
+      "nationality": "usa",
+      "helmet": "uk_beret_pol_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [],
+      "inventory": [
+        {
+          "item_id": "enfield_no2_mk1",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_revolver_clip_38 ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "enfield_no2_mk1",
+          "manual": false
+        },
+        {
+          "item_id": "m1911",
+          "item_type": "weapon",
+          "quantity": 1,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "m1911_mag ammo",
+          "item_type": "ammo",
+          "quantity": 30,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "m1911",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "",
+      "advanced": {
+        "role": "crew",
+        "role_label": "Equipage",
+        "generated_skirmish": true,
+        "weapon_period": "mid"
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "s2g_v7_mk3_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "emu_empire",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_av_5_gustav_065fb0_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_avilone",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_nova_47m_v_71b0c2_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_danemark",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_nova_2_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_nova",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_nova_3_c_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_nova",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_nova_8_helios_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_nova",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_ammo_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_qg_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_2_spg_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_m11_39_a_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_m11_39_b_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_bbk_1_a_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_at_gun_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_b_20mm_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_c_30mm_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_d_flame_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_e_aa_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_mg_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_3_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_bt_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_centor_mk3_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_centor_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_conqueror_1_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_conqueror_2_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_2_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_sab_9_47bis_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "sab",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_sab_12_a_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "sab",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_sab_9_a_bis_native_playable",
+      "source": "Projet actuel",
+      "mode": "dependency",
+      "category": "sab",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "staghound_mk1",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "btr",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "40mm_qf40_early",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "cannon",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "bedford_qld_engineer",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "car",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "bedford_qld_art_ammo",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "car",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "122mm_m1910_fin",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "cannon",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "170mm_minewerfer",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "cannon",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "76mm_m1927_fin_mid",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "cannon",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "heavy_mg_maxim_m1910_30",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "cannon",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "ford_3ton_fuel",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "car",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "ford_3ton_ammo",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "car",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "inf_crate_usa",
+      "source": "Vanilla",
+      "mode": "dependency",
+      "category": "special",
+      "period": "mid",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    }
+  ],
+  "squads": [
+    {
+      "squad_id": "fun_mid_light_infantry",
+      "display_name": "Escouade d'infanterie legere mid",
+      "period": "mid",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 80.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 5
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "infantry",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_rifle_squad",
+      "display_name": "Escouade d'infanterie standard mid",
+      "period": "mid",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 110.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 6
+        },
+        {
+          "breed_id": "fun_mid_machinegunner",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "infantry",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_veteran_infantry",
+      "display_name": "Escouade d'infanterie veterane mid",
+      "period": "mid",
+      "category": "inf2",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 145.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_assault",
+          "count": 3
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 3
+        },
+        {
+          "breed_id": "fun_mid_machinegunner",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "infantry",
+        "veteran",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_machinegun_team",
+      "display_name": "Equipe de mitrailleuse mid",
+      "period": "mid",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 45.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_machinegunner",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "support",
+        "mg",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_anti_tank_team",
+      "display_name": "Equipe antichar mid",
+      "period": "mid",
+      "category": "inf2",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 90.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_anti_tank",
+          "count": 2
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 3
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "anti_tank",
+        "support",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_recon_team",
+      "display_name": "Equipe de reconnaissance mid",
+      "period": "mid",
+      "category": "recon",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 65.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_sniper",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_assault",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "recon",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_sniper_team",
+      "display_name": "Equipe de tireur d'elite mid",
+      "period": "mid",
+      "category": "recon",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 40.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_sniper",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "recon",
+        "sniper",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_engineer_team",
+      "display_name": "Equipe d'ingenieurs mid",
+      "period": "mid",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 75.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_engineer",
+          "count": 3
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "engineer",
+        "support",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_medical_team",
+      "display_name": "Equipe medicale mid",
+      "period": "mid",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 30.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_medic",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "medic",
+        "support",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_crew_team",
+      "display_name": "Equipage mid",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 35.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 4
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "crew",
+        "vehicle",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_command_team",
+      "display_name": "Commandement mid",
+      "period": "mid",
+      "category": "support",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 60.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_radio_operator",
+          "count": 1
+        },
+        {
+          "breed_id": "fun_mid_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "officer",
+        "support",
+        "generated_skirmish"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_v7_mk3_native_playable",
+      "display_name": "s2g_v7_mk3_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_v7_mk3_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_v7_mk3_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_av_5_gustav_065fb0_playable",
+      "display_name": "s2g_av_5_gustav_065fb0_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_av_5_gustav_065fb0_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_av_5_gustav_065fb0_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_47m_v_71b0c2_playable",
+      "display_name": "s2g_nova_47m_v_71b0c2_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_nova_47m_v_71b0c2_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_nova_47m_v_71b0c2_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_2_native_playable",
+      "display_name": "s2g_nova_2_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_nova_2_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_nova_2_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_3_c_native_playable",
+      "display_name": "s2g_nova_3_c_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_nova_3_c_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_nova_3_c_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_8_helios_native_playable",
+      "display_name": "s2g_nova_8_helios_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_nova_8_helios_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_nova_8_helios_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_ammo_native_playable",
+      "display_name": "s2g_spr_1_ammo_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_ammo_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_ammo_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_qg_native_playable",
+      "display_name": "s2g_spr_1_qg_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_qg_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_qg_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_2_spg_native_playable",
+      "display_name": "s2g_spr_2_spg_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_2_spg_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_2_spg_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_m11_39_a_native_playable",
+      "display_name": "s2g_spr_m11_39_a_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_m11_39_a_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_m11_39_a_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_m11_39_b_native_playable",
+      "display_name": "s2g_spr_m11_39_b_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_m11_39_b_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_m11_39_b_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_bbk_1_a_native_playable",
+      "display_name": "s2g_bbk_1_a_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_bbk_1_a_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_bbk_1_a_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_at_gun_native_playable",
+      "display_name": "s2g_spr_1_at_gun_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_at_gun_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_at_gun_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_b_20mm_native_playable",
+      "display_name": "s2g_spr_1_b_20mm_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_b_20mm_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_b_20mm_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_c_30mm_native_playable",
+      "display_name": "s2g_spr_1_c_30mm_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_c_30mm_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_c_30mm_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_d_flame_native_playable",
+      "display_name": "s2g_spr_1_d_flame_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_d_flame_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_d_flame_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_e_aa_native_playable",
+      "display_name": "s2g_spr_1_e_aa_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_e_aa_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_e_aa_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_mg_native_playable",
+      "display_name": "s2g_spr_1_mg_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_mg_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_1_mg_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_3_native_playable",
+      "display_name": "s2g_spr_3_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_3_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_3_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_bt_native_playable",
+      "display_name": "s2g_spr_bt_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_bt_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_bt_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_centor_mk3_native_playable",
+      "display_name": "s2g_centor_mk3_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_centor_mk3_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_centor_mk3_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_centor_native_playable",
+      "display_name": "s2g_centor_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_centor_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_centor_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_conqueror_1_native_playable",
+      "display_name": "s2g_conqueror_1_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_conqueror_1_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_conqueror_1_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_conqueror_2_native_playable",
+      "display_name": "s2g_conqueror_2_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_conqueror_2_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_conqueror_2_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_2_native_playable",
+      "display_name": "s2g_spr_2_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_2_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_spr_2_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_sab_9_47bis_native_playable",
+      "display_name": "s2g_sab_9_47bis_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_sab_9_47bis_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_sab_9_47bis_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_sab_12_a_native_playable",
+      "display_name": "s2g_sab_12_a_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_sab_12_a_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_sab_12_a_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_s2g_sab_9_a_bis_native_playable",
+      "display_name": "s2g_sab_9_a_bis_native_playable",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_sab_9_a_bis_native_playable"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:s2g_sab_9_a_bis_native_playable"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_staghound_mk1",
+      "display_name": "staghound_mk1",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "staghound_mk1"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:staghound_mk1"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_40mm_qf40_early",
+      "display_name": "40mm_qf40_early",
+      "period": "mid",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 250.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "40mm_qf40_early"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Artillery",
+        "vehicle_icon:40mm_qf40_early"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_bedford_qld_engineer",
+      "display_name": "bedford_qld_engineer",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "bedford_qld_engineer"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:bedford_qld_engineer"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_bedford_qld_art_ammo",
+      "display_name": "bedford_qld_art_ammo",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "bedford_qld_art_ammo"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:bedford_qld_art_ammo"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_122mm_m1910_fin",
+      "display_name": "122mm_m1910_fin",
+      "period": "mid",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 250.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "122mm_m1910_fin"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Artillery",
+        "vehicle_icon:122mm_m1910_fin"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_170mm_minewerfer",
+      "display_name": "170mm_minewerfer",
+      "period": "mid",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 250.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "170mm_minewerfer"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Artillery",
+        "vehicle_icon:170mm_minewerfer"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_76mm_m1927_fin_mid",
+      "display_name": "76mm_m1927_fin_mid",
+      "period": "mid",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 250.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "76mm_m1927_fin_mid"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Artillery",
+        "vehicle_icon:76mm_m1927_fin_mid"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_heavy_mg_maxim_m1910_30",
+      "display_name": "heavy_mg_maxim_m1910_30",
+      "period": "mid",
+      "category": "empl",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 250.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 5
+        }
+      ],
+      "vehicles": [
+        "heavy_mg_maxim_m1910_30"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Artillery",
+        "vehicle_icon:heavy_mg_maxim_m1910_30"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_ford_3ton_fuel",
+      "display_name": "ford_3ton_fuel",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "ford_3ton_fuel"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:ford_3ton_fuel"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_ford_3ton_ammo",
+      "display_name": "ford_3ton_ammo",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "ford_3ton_ammo"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:ford_3ton_ammo"
+      ]
+    },
+    {
+      "squad_id": "fun_mid_inf_crate_usa",
+      "display_name": "inf_crate_usa",
+      "period": "mid",
+      "category": "vehicle",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 120.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fun_mid_crew",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "inf_crate_usa"
+      ],
+      "tags": [
+        "generated_skirmish",
+        "auto_vehicle",
+        "Other",
+        "vehicle_icon:inf_crate_usa"
+      ]
+    }
+  ],
+  "multiplayer": [
+    {
+      "squad_id": "fun_mid_light_infantry",
+      "category": "inf1",
+      "period": "mid",
+      "cost": 80.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_rifle_squad",
+      "category": "inf1",
+      "period": "mid",
+      "cost": 110.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_veteran_infantry",
+      "category": "inf2",
+      "period": "mid",
+      "cost": 145.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_machinegun_team",
+      "category": "support",
+      "period": "mid",
+      "cost": 45.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_anti_tank_team",
+      "category": "inf2",
+      "period": "mid",
+      "cost": 90.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_recon_team",
+      "category": "recon",
+      "period": "mid",
+      "cost": 65.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_sniper_team",
+      "category": "recon",
+      "period": "mid",
+      "cost": 40.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_engineer_team",
+      "category": "support",
+      "period": "mid",
+      "cost": 75.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_medical_team",
+      "category": "support",
+      "period": "mid",
+      "cost": 30.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_crew_team",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 35.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_command_team",
+      "category": "support",
+      "period": "mid",
+      "cost": 60.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_v7_mk3_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_av_5_gustav_065fb0_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_47m_v_71b0c2_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_2_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_3_c_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_nova_8_helios_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_ammo_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_qg_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_2_spg_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_m11_39_a_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_m11_39_b_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_bbk_1_a_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_at_gun_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_b_20mm_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_c_30mm_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_d_flame_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_e_aa_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_1_mg_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_3_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_bt_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_centor_mk3_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_centor_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_conqueror_1_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_conqueror_2_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_spr_2_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_sab_9_47bis_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_sab_12_a_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_s2g_sab_9_a_bis_native_playable",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_staghound_mk1",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_40mm_qf40_early",
+      "category": "empl",
+      "period": "mid",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_bedford_qld_engineer",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_bedford_qld_art_ammo",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_122mm_m1910_fin",
+      "category": "empl",
+      "period": "mid",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_170mm_minewerfer",
+      "category": "empl",
+      "period": "mid",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_76mm_m1927_fin_mid",
+      "category": "empl",
+      "period": "mid",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_heavy_mg_maxim_m1910_30",
+      "category": "empl",
+      "period": "mid",
+      "cost": 250.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_ford_3ton_fuel",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_ford_3ton_ammo",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    },
+    {
+      "squad_id": "fun_mid_inf_crate_usa",
+      "category": "vehicle",
+      "period": "mid",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": ""
+    }
+  ],
+  "conquest": [],
+  "weapon_pools": [
+    {
+      "period": "mid",
+      "rifles": [
+        "enfield_m1917"
+      ],
+      "smgs": [
+        "mp28"
+      ],
+      "machineguns": [
+        "bar"
+      ],
+      "semi_auto_rifles": [
+        "svt40"
+      ],
+      "sniper_rifles": [
+        "enfield_no4_mk1t"
+      ],
+      "antitank_weapons": [
+        "boys_mk1"
+      ],
+      "flamethrowers": [],
+      "pistols": [
+        "enfield_no2_mk1",
+        "m1911"
+      ],
+      "other_weapons": []
+    }
+  ],
+  "doctrines": [],
+  "research": [],
+  "localization": [
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_rifleman",
+      "english": "Fusilier",
+      "french": "Fusilier"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_leader",
+      "english": "Chef de squad",
+      "french": "Chef de squad"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_assault",
+      "english": "Assaut",
+      "french": "Assaut"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_machinegunner",
+      "english": "Mitrailleur",
+      "french": "Mitrailleur"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_anti_tank",
+      "english": "Antichar",
+      "french": "Antichar"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_sniper",
+      "english": "Tireur de precision",
+      "french": "Tireur de precision"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_grenadier",
+      "english": "Grenadier",
+      "french": "Grenadier"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_radio_operator",
+      "english": "Operateur radio",
+      "french": "Operateur radio"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_flamethrower",
+      "english": "Lance-flammes",
+      "french": "Lance-flammes"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_at_miner",
+      "english": "Mineur antichar",
+      "french": "Mineur antichar"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_engineer",
+      "english": "Ingenieur",
+      "french": "Ingenieur"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_medic",
+      "english": "Medecin",
+      "french": "Medecin"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_tankman",
+      "english": "Tankiste",
+      "french": "Tankiste"
+    },
+    {
+      "context": "desc/human/mp/fun/mid/fun_mid_crew",
+      "english": "Equipage",
+      "french": "Equipage"
+    },
+    {
+      "context": "desc/squad/fun_mid_light_infantry(fun)",
+      "english": "Escouade d'infanterie legere mid",
+      "french": "Escouade d'infanterie legere mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_rifle_squad(fun)",
+      "english": "Escouade d'infanterie standard mid",
+      "french": "Escouade d'infanterie standard mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_veteran_infantry(fun)",
+      "english": "Escouade d'infanterie veterane mid",
+      "french": "Escouade d'infanterie veterane mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_machinegun_team(fun)",
+      "english": "Equipe de mitrailleuse mid",
+      "french": "Equipe de mitrailleuse mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_anti_tank_team(fun)",
+      "english": "Equipe antichar mid",
+      "french": "Equipe antichar mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_recon_team(fun)",
+      "english": "Equipe de reconnaissance mid",
+      "french": "Equipe de reconnaissance mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_sniper_team(fun)",
+      "english": "Equipe de tireur d'elite mid",
+      "french": "Equipe de tireur d'elite mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_engineer_team(fun)",
+      "english": "Equipe d'ingenieurs mid",
+      "french": "Equipe d'ingenieurs mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_medical_team(fun)",
+      "english": "Equipe medicale mid",
+      "french": "Equipe medicale mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_crew_team(fun)",
+      "english": "Equipage mid",
+      "french": "Equipage mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_command_team(fun)",
+      "english": "Commandement mid",
+      "french": "Commandement mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_v7_mk3_native_playable(fun)",
+      "english": "s2g_v7_mk3_native_playable",
+      "french": "s2g_v7_mk3_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_av_5_gustav_065fb0_playable(fun)",
+      "english": "s2g_av_5_gustav_065fb0_playable",
+      "french": "s2g_av_5_gustav_065fb0_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_nova_47m_v_71b0c2_playable(fun)",
+      "english": "s2g_nova_47m_v_71b0c2_playable",
+      "french": "s2g_nova_47m_v_71b0c2_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_nova_2_native_playable(fun)",
+      "english": "s2g_nova_2_native_playable",
+      "french": "s2g_nova_2_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_nova_3_c_native_playable(fun)",
+      "english": "s2g_nova_3_c_native_playable",
+      "french": "s2g_nova_3_c_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_nova_8_helios_native_playable(fun)",
+      "english": "s2g_nova_8_helios_native_playable",
+      "french": "s2g_nova_8_helios_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_ammo_native_playable(fun)",
+      "english": "s2g_spr_1_ammo_native_playable",
+      "french": "s2g_spr_1_ammo_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_qg_native_playable(fun)",
+      "english": "s2g_spr_1_qg_native_playable",
+      "french": "s2g_spr_1_qg_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_2_spg_native_playable(fun)",
+      "english": "s2g_spr_2_spg_native_playable",
+      "french": "s2g_spr_2_spg_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_m11_39_a_native_playable(fun)",
+      "english": "s2g_spr_m11_39_a_native_playable",
+      "french": "s2g_spr_m11_39_a_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_m11_39_b_native_playable(fun)",
+      "english": "s2g_spr_m11_39_b_native_playable",
+      "french": "s2g_spr_m11_39_b_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_bbk_1_a_native_playable(fun)",
+      "english": "s2g_bbk_1_a_native_playable",
+      "french": "s2g_bbk_1_a_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_at_gun_native_playable(fun)",
+      "english": "s2g_spr_1_at_gun_native_playable",
+      "french": "s2g_spr_1_at_gun_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_b_20mm_native_playable(fun)",
+      "english": "s2g_spr_1_b_20mm_native_playable",
+      "french": "s2g_spr_1_b_20mm_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_c_30mm_native_playable(fun)",
+      "english": "s2g_spr_1_c_30mm_native_playable",
+      "french": "s2g_spr_1_c_30mm_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_d_flame_native_playable(fun)",
+      "english": "s2g_spr_1_d_flame_native_playable",
+      "french": "s2g_spr_1_d_flame_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_e_aa_native_playable(fun)",
+      "english": "s2g_spr_1_e_aa_native_playable",
+      "french": "s2g_spr_1_e_aa_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_1_mg_native_playable(fun)",
+      "english": "s2g_spr_1_mg_native_playable",
+      "french": "s2g_spr_1_mg_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_3_native_playable(fun)",
+      "english": "s2g_spr_3_native_playable",
+      "french": "s2g_spr_3_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_bt_native_playable(fun)",
+      "english": "s2g_spr_bt_native_playable",
+      "french": "s2g_spr_bt_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_centor_mk3_native_playable(fun)",
+      "english": "s2g_centor_mk3_native_playable",
+      "french": "s2g_centor_mk3_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_centor_native_playable(fun)",
+      "english": "s2g_centor_native_playable",
+      "french": "s2g_centor_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_conqueror_1_native_playable(fun)",
+      "english": "s2g_conqueror_1_native_playable",
+      "french": "s2g_conqueror_1_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_conqueror_2_native_playable(fun)",
+      "english": "s2g_conqueror_2_native_playable",
+      "french": "s2g_conqueror_2_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_spr_2_native_playable(fun)",
+      "english": "s2g_spr_2_native_playable",
+      "french": "s2g_spr_2_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_sab_9_47bis_native_playable(fun)",
+      "english": "s2g_sab_9_47bis_native_playable",
+      "french": "s2g_sab_9_47bis_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_sab_12_a_native_playable(fun)",
+      "english": "s2g_sab_12_a_native_playable",
+      "french": "s2g_sab_12_a_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_s2g_sab_9_a_bis_native_playable(fun)",
+      "english": "s2g_sab_9_a_bis_native_playable",
+      "french": "s2g_sab_9_a_bis_native_playable"
+    },
+    {
+      "context": "desc/squad/fun_mid_staghound_mk1(fun)",
+      "english": "staghound_mk1",
+      "french": "staghound_mk1"
+    },
+    {
+      "context": "desc/squad/fun_mid_40mm_qf40_early(fun)",
+      "english": "40mm_qf40_early",
+      "french": "40mm_qf40_early"
+    },
+    {
+      "context": "desc/squad/fun_mid_bedford_qld_engineer(fun)",
+      "english": "bedford_qld_engineer",
+      "french": "bedford_qld_engineer"
+    },
+    {
+      "context": "desc/squad/fun_mid_bedford_qld_art_ammo(fun)",
+      "english": "bedford_qld_art_ammo",
+      "french": "bedford_qld_art_ammo"
+    },
+    {
+      "context": "desc/squad/fun_mid_122mm_m1910_fin(fun)",
+      "english": "122mm_m1910_fin",
+      "french": "122mm_m1910_fin"
+    },
+    {
+      "context": "desc/squad/fun_mid_170mm_minewerfer(fun)",
+      "english": "170mm_minewerfer",
+      "french": "170mm_minewerfer"
+    },
+    {
+      "context": "desc/squad/fun_mid_76mm_m1927_fin_mid(fun)",
+      "english": "76mm_m1927_fin_mid",
+      "french": "76mm_m1927_fin_mid"
+    },
+    {
+      "context": "desc/squad/fun_mid_heavy_mg_maxim_m1910_30(fun)",
+      "english": "heavy_mg_maxim_m1910_30",
+      "french": "heavy_mg_maxim_m1910_30"
+    },
+    {
+      "context": "desc/squad/fun_mid_ford_3ton_fuel(fun)",
+      "english": "ford_3ton_fuel",
+      "french": "ford_3ton_fuel"
+    },
+    {
+      "context": "desc/squad/fun_mid_ford_3ton_ammo(fun)",
+      "english": "ford_3ton_ammo",
+      "french": "ford_3ton_ammo"
+    },
+    {
+      "context": "desc/squad/fun_mid_inf_crate_usa(fun)",
+      "english": "inf_crate_usa",
+      "french": "inf_crate_usa"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fun_allround",
+      "english": "Polyvalente",
+      "french": "Polyvalente"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fun_offensive",
+      "english": "Offensive",
+      "french": "Offensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/mid_fun_defensive",
+      "english": "Defensive",
+      "french": "Defensive"
+    }
+  ],
+  "manual_weapon_ammo_links": {},
+  "resource_category_overrides": {},
+  "quick_multiplayer_templates": {},
+  "export_options": {
+    "integrate_custom_resources": false,
+    "create_backups": true,
+    "write_preview_first": true
+  },
+  "export_path": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\Pax_Ferrum"
+}

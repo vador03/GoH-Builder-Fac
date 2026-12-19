@@ -1,0 +1,25 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "flame"}
+	{icon_priority 0}
+	{tags "soldier flamethrower assault"}
+	{nationality fib}
+	{armors
+		{head uk_beret_tank}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "no2_flame_thrower" filled}
+		{item "flame_thrower ammo" 120}
+		{item "bandage_eng" 2}
+		{in_hands 0}
+	}
+}

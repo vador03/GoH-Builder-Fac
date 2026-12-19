@@ -1,0 +1,25 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "at"}
+	{icon_priority 0}
+	{tags "soldier anti_tank"}
+	{nationality fib}
+	{armors
+		{head uk_beret_tank}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "piat" filled}
+		{item "piat_bomb heat ammo" 6}
+		{item "bandage_eng" 2}
+		{in_hands 0}
+	}
+}

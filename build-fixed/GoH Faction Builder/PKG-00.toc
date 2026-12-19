@@ -1,0 +1,59 @@
+('E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction Builder\\GoH '
+ 'Faction Builder.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction '
+   'Builder\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction '
+   'Builder\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction '
+   'Builder\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction '
+   'Builder\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction '
+   'Builder\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'E:\\Documents\\GoH Builder Fac\\build-fixed\\GoH Faction '
+   'Builder\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'E:\\Documents\\GoH Builder '
+   'Fac\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'E:\\Documents\\GoH Builder '
+   'Fac\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyside6',
+   'E:\\Documents\\GoH Builder '
+   'Fac\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
+   'PYSOURCE'),
+  ('__main__',
+   'E:\\Documents\\GoH Builder Fac\\goh_faction_builder\\__main__.py',
+   'PYSOURCE')],
+ 'python312.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)

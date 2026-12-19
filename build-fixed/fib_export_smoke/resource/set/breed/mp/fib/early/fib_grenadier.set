@@ -1,0 +1,25 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "grenade"}
+	{icon_priority 0}
+	{tags "soldier grenadier"}
+	{nationality fib}
+	{armors
+		{head uk_beret_tank}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "enfield_no4_mk1_grenade_launcher" filled}
+		{item "eng_grenade he ammo" 12}
+		{item "bandage_eng" 2}
+		{in_hands 0}
+	}
+}

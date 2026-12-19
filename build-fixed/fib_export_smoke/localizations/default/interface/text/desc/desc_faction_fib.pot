@@ -1,0 +1,205 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: GoH Faction Builder fib\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "desc/human/mp/fib/early/fib_anti_tank"
+msgid "Antichar"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_assault"
+msgid "Assaut"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_at_miner"
+msgid "Mineur antichar"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_crew"
+msgid "Equipage"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_engineer"
+msgid "Ingenieur"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_flamethrower"
+msgid "Lance-flammes"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_grenadier"
+msgid "Grenadier"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_leader"
+msgid "Chef de squad"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_machinegunner"
+msgid "Mitrailleur"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_medic"
+msgid "Medecin"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_radio_operator"
+msgid "Operateur radio"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_rifleman"
+msgid "Fusilier"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_sniper"
+msgid "Tireur de precision"
+msgstr ""
+
+
+msgctxt "desc/human/mp/fib/early/fib_tankman"
+msgid "Tankiste"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_assault_squad(fib)"
+msgid "Groupe d'assaut"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_at_miner_team(fib)"
+msgid "Equipe de mines antichar"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_at_team(fib)"
+msgid "Equipe antichar"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_crew_team(fib)"
+msgid "Equipage de vehicule"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_engineer_team(fib)"
+msgid "Equipe d'ingenieurs"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_flamethrower_team(fib)"
+msgid "Equipe lance-flammes"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_grenadier_team(fib)"
+msgid "Equipe de grenadiers"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_radio_team(fib)"
+msgid "Equipe de commandement radio"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_rifle_squad(fib)"
+msgid "Groupe de fusiliers"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_sniper_team(fib)"
+msgid "Equipe de tireurs de precision"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_spr_1_20(fib)"
+msgid "SPR-120mm"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_spr_1_mg(fib)"
+msgid "SPR-1 MG"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_support_squad(fib)"
+msgid "Groupe de soutien"
+msgstr ""
+
+
+msgctxt "desc/squad/fib_tank_crew(fib)"
+msgid "Equipage de char"
+msgstr ""
+
+
+msgctxt "mp/army/fib"
+msgid "FIB"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/early_fib_allround"
+msgid "All-Round"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/early_fib_defensive"
+msgid "Defensive"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/early_fib_irregular"
+msgid "Irregular"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/early_fib_offensive"
+msgid "Offensive"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/early_fib_support"
+msgid "Support"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/mid_fib_allround"
+msgid "All-Round"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/mid_fib_defensive"
+msgid "Defensive"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/mid_fib_irregular"
+msgid "Irregular"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/mid_fib_offensive"
+msgid "Offensive"
+msgstr ""
+
+
+msgctxt "mp/lobby/doctrine/mid_fib_support"
+msgid "Support"
+msgstr ""

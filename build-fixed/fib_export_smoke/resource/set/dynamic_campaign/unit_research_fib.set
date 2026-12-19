@@ -1,0 +1,32 @@
+{IconGap 28}
+	{positions
+		{"fib_rifle_squad(fib)" 0 2}
+		{"fib_engineer_team(fib)" 2 3}
+		{"fib_support_squad(fib)" 4 2}
+		{"fib_assault_squad(fib)" 6 3}
+		{"fib_at_team(fib)" 8 2}
+		{"fib_at_miner_team(fib)" 10 3}
+		{"fib_sniper_team(fib)" 12 2}
+		{"fib_grenadier_team(fib)" 14 3}
+		{"fib_radio_team(fib)" 16 2}
+		{"fib_flamethrower_team(fib)" 18 3}
+		{"fib_crew_team(fib)" 20 2}
+		{"fib_tank_crew(fib)" 22 3}
+		{"fib_spr_1_mg(fib)" 24 2}
+		{"fib_spr_1_20(fib)" 26 2}
+	}
+
+	{"fib_rifle_squad(fib)" requires "" costs 1 position 0 2}
+	{"fib_engineer_team(fib)" requires "fib_rifle_squad(fib)" costs 1 position 2 3}
+	{"fib_support_squad(fib)" requires "fib_rifle_squad(fib)" costs 1 position 4 2}
+	{"fib_assault_squad(fib)" requires "fib_rifle_squad(fib)" costs 2 position 6 3}
+	{"fib_at_team(fib)" requires "fib_rifle_squad(fib)" costs 2 position 8 2}
+	{"fib_at_miner_team(fib)" requires "fib_engineer_team(fib)" costs 2 position 10 3}
+	{"fib_sniper_team(fib)" requires "fib_rifle_squad(fib)" costs 2 position 12 2}
+	{"fib_grenadier_team(fib)" requires "fib_rifle_squad(fib)" costs 2 position 14 3}
+	{"fib_radio_team(fib)" requires "fib_support_squad(fib)" costs 2 position 16 2}
+	{"fib_flamethrower_team(fib)" requires "fib_assault_squad(fib)" costs 3 position 18 3}
+	{"fib_crew_team(fib)" requires "fib_rifle_squad(fib)" costs 1 position 20 2}
+	{"fib_tank_crew(fib)" requires "fib_crew_team(fib)" costs 1 position 22 3}
+	{"fib_spr_1_mg(fib)" requires "" costs 1 position 24 2}
+	{"fib_spr_1_20(fib)" requires "fib_spr_1_mg_fib SPR-1_mg(fib)" costs 4 position 26 2}

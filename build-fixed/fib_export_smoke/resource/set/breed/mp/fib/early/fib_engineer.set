@@ -1,0 +1,26 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "engineer"}
+	{icon_priority 0}
+	{tags "soldier engineer"}
+	{nationality fib}
+	{armors
+		{head uk_beret_tank}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "de_lisle_carbine" filled}
+		{item "de_lisle_carbine_mag ammo" 60}
+		{item "bandage_eng" 2}
+		{item "repair_kit"}
+		{in_hands 0}
+	}
+}

@@ -1,0 +1,26 @@
+{breed
+	{behaviour soldier}
+	{skin "eng_regular"}
+	{portrait "eng_regular"}
+	{icon "smg"}
+	{icon_priority 0}
+	{tags "soldier assault"}
+	{nationality fib}
+	{armors
+		{head uk_beret_tank}
+	}
+	{perks
+		(include "ability.inc")
+	}
+	{veterancy
+		(include "ability.inc")
+		("veterancy_lvl_0")
+	}
+	{inventory
+		{item "20mm_polsten" filled}
+		{item "bulleteng_20_auto ap ammo" 120}
+		{item "bandage_eng" 2}
+		{item "knife_eng"}
+		{in_hands 0}
+	}
+}

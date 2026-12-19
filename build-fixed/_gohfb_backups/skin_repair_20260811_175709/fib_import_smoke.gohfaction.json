@@ -1,0 +1,1891 @@
+{
+  "version": 1,
+  "sources": {
+    "goh_root": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell",
+    "vanilla_extracted_root": "",
+    "mods_root": "",
+    "personal_mods": [
+      {
+        "name": "Pax_Ferrum",
+        "path": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\Pax_Ferrum",
+        "enabled": true
+      }
+    ],
+    "project_resource_root": "",
+    "output_mode": "existing_mod",
+    "output_path": "E:\\SteamLibrary\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\Pax_Ferrum"
+  },
+  "faction": {
+    "faction_id": "fib",
+    "tag": "NEW",
+    "display_name": "FIB",
+    "nationality": "fib",
+    "side": "fib",
+    "periods": [
+      "mid",
+      "early"
+    ],
+    "description": "",
+    "color": "#506070",
+    "icon": "",
+    "portraits": [],
+    "reference_faction": "fib"
+  },
+  "breeds": [
+    {
+      "breed_id": "fib_anti_tank",
+      "path": "mp/fib/early/fib_anti_tank",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "at",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "anti_tank"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "piat",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "piat_bomb heat ammo",
+          "item_type": "ammo",
+          "quantity": 6.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"at\"}\n\t{icon_priority 0}\n\t{tags \"soldier anti_tank\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"piat\" filled}\n\t\t{item \"piat_bomb heat ammo\" 6}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_anti_tank",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_assault",
+      "path": "mp/fib/early/fib_assault",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "smg",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "assault"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "20mm_polsten",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bulleteng_20_auto ap ammo",
+          "item_type": "ammo",
+          "quantity": 120.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "knife_eng",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"smg\"}\n\t{icon_priority 0}\n\t{tags \"soldier assault\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"20mm_polsten\" filled}\n\t\t{item \"bulleteng_20_auto ap ammo\" 120}\n\t\t{item \"bandage_eng\" 2}\n\t\t{item \"knife_eng\"}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_assault",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_at_miner",
+      "path": "mp/fib/early/fib_at_miner",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "engineer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "engineer",
+        "anti_tank",
+        "miner"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "de_lisle_carbine",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "de_lisle_carbine_mag ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mine_detector",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "dynamite_ger_x3",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"engineer\"}\n\t{icon_priority 0}\n\t{tags \"soldier engineer anti_tank miner\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"de_lisle_carbine\" filled}\n\t\t{item \"de_lisle_carbine_mag ammo\" 60}\n\t\t{item \"bandage_eng\" 2}\n\t\t{item \"mine_detector\"}\n\t\t{item \"dynamite_ger_x3\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_at_miner",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_crew",
+      "path": "mp/fib/early/fib_crew",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "crew",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "crew"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_pol_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "webley_mk4",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_revolver_clip_45 ammo",
+          "item_type": "ammo",
+          "quantity": 30.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"crew\"}\n\t{icon_priority 0}\n\t{tags \"soldier crew\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_pol_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"webley_mk4\" filled}\n\t\t{item \"eng_revolver_clip_45 ammo\" 30}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_crew",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_engineer",
+      "path": "mp/fib/early/fib_engineer",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "engineer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "engineer"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "de_lisle_carbine",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "de_lisle_carbine_mag ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "repair_kit",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"engineer\"}\n\t{icon_priority 0}\n\t{tags \"soldier engineer\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"de_lisle_carbine\" filled}\n\t\t{item \"de_lisle_carbine_mag ammo\" 60}\n\t\t{item \"bandage_eng\" 2}\n\t\t{item \"repair_kit\"}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_engineer",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_flamethrower",
+      "path": "mp/fib/early/fib_flamethrower",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "flame",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "flamethrower",
+        "assault"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "no2_flame_thrower",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "flame_thrower ammo",
+          "item_type": "ammo",
+          "quantity": 120.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"flame\"}\n\t{icon_priority 0}\n\t{tags \"soldier flamethrower assault\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"no2_flame_thrower\" filled}\n\t\t{item \"flame_thrower ammo\" 120}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_flamethrower",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_grenadier",
+      "path": "mp/fib/early/fib_grenadier",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "grenade",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "grenadier"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "enfield_no4_mk1_grenade_launcher",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_grenade he ammo",
+          "item_type": "ammo",
+          "quantity": 12.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"grenade\"}\n\t{icon_priority 0}\n\t{tags \"soldier grenadier\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"enfield_no4_mk1_grenade_launcher\" filled}\n\t\t{item \"eng_grenade he ammo\" 12}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_grenadier",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_leader",
+      "path": "mp/fib/early/fib_leader",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "officer",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "leader"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_peaked_cap_inf",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "20mm_polsten",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bulleteng_20_auto ap ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"officer\"}\n\t{icon_priority 0}\n\t{tags \"soldier leader\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_peaked_cap_inf}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"20mm_polsten\" filled}\n\t\t{item \"bulleteng_20_auto ap ammo\" 60}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_leader",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_machinegunner",
+      "path": "mp/fib/early/fib_machinegunner",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "mg",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "machinegunner"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "vickers",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "mgun_eng belt ammo",
+          "item_type": "ammo",
+          "quantity": 200.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"mg\"}\n\t{icon_priority 0}\n\t{tags \"soldier machinegunner\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"vickers\" filled}\n\t\t{item \"mgun_eng belt ammo\" 200}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_machinegunner",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_medic",
+      "path": "mp/fib/early/fib_medic",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "medic",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "medic"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_helm_brodie_medic",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "de_lisle_carbine",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "de_lisle_carbine_mag ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 6.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"medic\"}\n\t{icon_priority 0}\n\t{tags \"soldier medic\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_helm_brodie_medic}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"de_lisle_carbine\" filled}\n\t\t{item \"de_lisle_carbine_mag ammo\" 60}\n\t\t{item \"bandage_eng\" 6}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_medic",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_radio_operator",
+      "path": "mp/fib/early/fib_radio_operator",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "radio",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "radio"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "de_lisle_carbine",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "de_lisle_carbine_mag ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_radio",
+          "item_type": "equipment",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"radio\"}\n\t{icon_priority 0}\n\t{tags \"soldier radio\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"de_lisle_carbine\" filled}\n\t\t{item \"de_lisle_carbine_mag ammo\" 60}\n\t\t{item \"bandage_eng\" 2}\n\t\t{item \"eng_radio\"}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_radio_operator",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_rifleman",
+      "path": "mp/fib/early/fib_rifleman",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "rifleman"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "enfield_m1917",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_usa clip ammo",
+          "item_type": "ammo",
+          "quantity": 60.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"rifle\"}\n\t{icon_priority 0}\n\t{tags \"soldier rifleman\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"enfield_m1917\" filled}\n\t\t{item \"rifle_usa clip ammo\" 60}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_rifleman",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_sniper",
+      "path": "mp/fib/early/fib_sniper",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "rifle",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "sniper"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "enfield_no4_mk1",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "rifle_eng clip ammo",
+          "item_type": "ammo",
+          "quantity": 40.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"rifle\"}\n\t{icon_priority 0}\n\t{tags \"soldier sniper\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"enfield_no4_mk1\" filled}\n\t\t{item \"rifle_eng clip ammo\" 40}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_sniper",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    },
+    {
+      "breed_id": "fib_tankman",
+      "path": "mp/fib/early/fib_tankman",
+      "behaviour": "soldier",
+      "skin": "eng_regular",
+      "portrait": "eng_regular",
+      "icon": "crew",
+      "icon_priority": 0,
+      "tags": [
+        "soldier",
+        "crew",
+        "tankman"
+      ],
+      "nationality": "fib",
+      "helmet": "uk_beret_pol_tank",
+      "armor": "",
+      "perks": [],
+      "veterancy": [
+        "veterancy_lvl_0"
+      ],
+      "inventory": [
+        {
+          "item_id": "webley_mk4",
+          "item_type": "weapon",
+          "quantity": 1.0,
+          "secondary_quantity": null,
+          "filled": true,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "eng_revolver_clip_45 ammo",
+          "item_type": "ammo",
+          "quantity": 30.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        },
+        {
+          "item_id": "bandage_eng",
+          "item_type": "equipment",
+          "quantity": 2.0,
+          "secondary_quantity": null,
+          "filled": false,
+          "compatible_with": "",
+          "manual": false
+        }
+      ],
+      "in_hands": 0,
+      "source_raw": "{breed\n\t{behaviour soldier}\n\t{skin \"eng_regular\"}\n\t{portrait \"eng_regular\"}\n\t{icon \"crew\"}\n\t{icon_priority 0}\n\t{tags \"soldier crew tankman\"}\n\t{nationality fib}\n\t{armors\n\t\t{head uk_beret_pol_tank}\n\t}\n\t{perks\n\t\t(include \"ability.inc\")\n\t}\n\t{veterancy\n\t\t(include \"ability.inc\")\n\t\t(\"veterancy_lvl_0\")\n\t}\n\t{inventory\n\t\t{item \"webley_mk4\" filled}\n\t\t{item \"eng_revolver_clip_45 ammo\" 30}\n\t\t{item \"bandage_eng\" 2}\n\t\t{in_hands 0}\n\t}\n}\n",
+      "advanced": {
+        "source_breed": "mp/fib/early/fib_tankman",
+        "source_origin": "Mod personnel [Pax_Ferrum]",
+        "preserve_source_raw": true,
+        "imported_faction": "fib"
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "s2g_spr_1_mg_native_playable",
+      "source": "Pax_Ferrum",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "early",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    },
+    {
+      "vehicle_id": "s2g_spr_1_b_20mm_native_playable",
+      "source": "Pax_Ferrum",
+      "mode": "dependency",
+      "category": "ferrum_spr",
+      "period": "early",
+      "role": "",
+      "cost": 0.0,
+      "level": "",
+      "crew_count": 0,
+      "commander_count": 0,
+      "passenger_count": 0
+    }
+  ],
+  "squads": [
+    {
+      "squad_id": "fib_rifle_squad",
+      "display_name": "Fib Rifle Squad",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 6
+        },
+        {
+          "breed_id": "fib_machinegunner",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_engineer_team",
+      "display_name": "Fib Engineer Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_engineer",
+          "count": 3
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_support_squad",
+      "display_name": "Fib Support Squad",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 4
+        },
+        {
+          "breed_id": "fib_machinegunner",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_medic",
+          "count": 1
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_assault_squad",
+      "display_name": "Fib Assault Squad",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 5
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_at_team",
+      "display_name": "Fib At Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_anti_tank",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 3
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_at_miner_team",
+      "display_name": "Fib At Miner Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_at_miner",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_engineer",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_sniper_team",
+      "display_name": "Fib Sniper Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_sniper",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_grenadier_team",
+      "display_name": "Fib Grenadier Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_grenadier",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 3
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_radio_team",
+      "display_name": "Fib Radio Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_leader",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_radio_operator",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_flamethrower_team",
+      "display_name": "Fib Flamethrower Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 3,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_flamethrower",
+          "count": 1
+        },
+        {
+          "breed_id": "fib_assault",
+          "count": 2
+        },
+        {
+          "breed_id": "fib_rifleman",
+          "count": 2
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_crew_team",
+      "display_name": "Fib Crew Team",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_crew",
+          "count": 4
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_tank_crew",
+      "display_name": "Fib Tank Crew",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 5
+        }
+      ],
+      "vehicles": [],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_spr_1_mg",
+      "display_name": "Fib Spr 1 Mg",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_mg_native_playable"
+      ],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    },
+    {
+      "squad_id": "fib_spr_1_20",
+      "display_name": "Fib Spr 1 20",
+      "period": "early",
+      "category": "inf1",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "manual_cost": false,
+      "members": [
+        {
+          "breed_id": "fib_tankman",
+          "count": 2
+        }
+      ],
+      "vehicles": [
+        "s2g_spr_1_b_20mm_native_playable"
+      ],
+      "tags": [
+        "imported_catalog",
+        "source:fib"
+      ]
+    }
+  ],
+  "multiplayer": [
+    {
+      "squad_id": "fib_rifle_squad",
+      "category": "inf1",
+      "period": "early",
+      "cost": 110.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types\" side(fib) period(early) lvl(lvl1) cost(110) name(fib_rifle_squad) c1(fib_leader:1) c2(fib_rifleman:6) c3(fib_machinegunner:1))"
+    },
+    {
+      "squad_id": "fib_engineer_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 75.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types\" side(fib) period(early) lvl(lvl1) cost(75) name(fib_engineer_team) c1(fib_engineer:3) c2(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_support_squad",
+      "category": "inf1",
+      "period": "early",
+      "cost": 100.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with4types\" side(fib) period(early) lvl(lvl1) cost(100) name(fib_support_squad) c1(fib_leader:1) c2(fib_rifleman:4) c3(fib_machinegunner:1) c4(fib_medic:1))"
+    },
+    {
+      "squad_id": "fib_assault_squad",
+      "category": "inf1",
+      "period": "early",
+      "cost": 130.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types\" side(fib) period(early) lvl(lvl2) cost(130) name(fib_assault_squad) c1(fib_leader:1) c2(fib_assault:5) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_at_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 90.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types\" side(fib) period(early) lvl(lvl2) cost(90) name(fib_at_team) c1(fib_anti_tank:2) c2(fib_rifleman:3))"
+    },
+    {
+      "squad_id": "fib_at_miner_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 95.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types\" side(fib) period(early) lvl(lvl2) cost(95) name(fib_at_miner_team) c1(fib_at_miner:2) c2(fib_engineer:1) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_sniper_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 85.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types\" side(fib) period(early) lvl(lvl2) cost(85) name(fib_sniper_team) c1(fib_sniper:2) c2(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_grenadier_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 105.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types\" side(fib) period(early) lvl(lvl2) cost(105) name(fib_grenadier_team) c1(fib_grenadier:2) c2(fib_rifleman:3))"
+    },
+    {
+      "squad_id": "fib_radio_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 100.0,
+      "level": "lvl2",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types\" side(fib) period(early) lvl(lvl2) cost(100) name(fib_radio_team) c1(fib_leader:1) c2(fib_radio_operator:1) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_flamethrower_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 130.0,
+      "level": "lvl3",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types\" side(fib) period(early) lvl(lvl3) cost(130) name(fib_flamethrower_team) c1(fib_flamethrower:1) c2(fib_assault:2) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_crew_team",
+      "category": "inf1",
+      "period": "early",
+      "cost": 45.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types\" side(fib) period(early) lvl(lvl1) cost(45) name(fib_crew_team) c1(fib_crew:4))"
+    },
+    {
+      "squad_id": "fib_tank_crew",
+      "category": "inf1",
+      "period": "early",
+      "cost": 60.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types\" side(fib) period(early) lvl(lvl1) cost(60) name(fib_tank_crew) c1(fib_tankman:5))"
+    },
+    {
+      "squad_id": "fib_spr_1_mg",
+      "category": "inf1",
+      "period": "early",
+      "cost": 100.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types\" side(fib) period(early) lvl(lvl1) cost(100) name(fib_spr_1_mg) c1(fib_tankman:2) vehicle(s2g_spr_1_mg_native_playable))"
+    },
+    {
+      "squad_id": "fib_spr_1_20",
+      "category": "inf1",
+      "period": "early",
+      "cost": 120.0,
+      "level": "lvl1",
+      "cooldown": 180,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types\" side(fib) period(early) lvl(lvl1) cost(120) name(fib_spr_1_20) c1(fib_tankman:2) vehicle(s2g_spr_1_b_20mm_native_playable))"
+    }
+  ],
+  "conquest": [
+    {
+      "squad_id": "fib_rifle_squad",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_rifle_squad) c1(fib_leader:1) c2(fib_rifleman:6) c3(fib_machinegunner:1))"
+    },
+    {
+      "squad_id": "fib_engineer_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_engineer_team) c1(fib_engineer:3) c2(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_support_squad",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with4types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_support_squad) c1(fib_leader:1) c2(fib_rifleman:4) c3(fib_machinegunner:1) c4(fib_medic:1))"
+    },
+    {
+      "squad_id": "fib_assault_squad",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types_conquest\" side(fib) period(early) min_stage(2) max_stage(99) name(fib_assault_squad) c1(fib_leader:1) c2(fib_assault:5) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_at_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types_conquest\" side(fib) period(early) min_stage(2) max_stage(99) name(fib_at_team) c1(fib_anti_tank:2) c2(fib_rifleman:3))"
+    },
+    {
+      "squad_id": "fib_at_miner_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types_conquest\" side(fib) period(early) min_stage(2) max_stage(99) name(fib_at_miner_team) c1(fib_at_miner:2) c2(fib_engineer:1) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_sniper_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types_conquest\" side(fib) period(early) min_stage(2) max_stage(99) name(fib_sniper_team) c1(fib_sniper:2) c2(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_grenadier_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with2types_conquest\" side(fib) period(early) min_stage(2) max_stage(99) name(fib_grenadier_team) c1(fib_grenadier:2) c2(fib_rifleman:3))"
+    },
+    {
+      "squad_id": "fib_radio_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 2,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types_conquest\" side(fib) period(early) min_stage(2) max_stage(99) name(fib_radio_team) c1(fib_leader:1) c2(fib_radio_operator:1) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_flamethrower_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 3,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with3types_conquest\" side(fib) period(early) min_stage(3) max_stage(99) name(fib_flamethrower_team) c1(fib_flamethrower:1) c2(fib_assault:2) c3(fib_rifleman:2))"
+    },
+    {
+      "squad_id": "fib_crew_team",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_crew_team) c1(fib_crew:4))"
+    },
+    {
+      "squad_id": "fib_tank_crew",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_tank_crew) c1(fib_tankman:5))"
+    },
+    {
+      "squad_id": "fib_spr_1_mg",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_spr_1_mg) c1(fib_tankman:2) vehicle(s2g_spr_1_mg_native_playable))"
+    },
+    {
+      "squad_id": "fib_spr_1_20",
+      "category": "inf1",
+      "period": "early",
+      "min_stage": 1,
+      "max_stage": 99,
+      "cost": 0.0,
+      "raw_options": "",
+      "raw_entry": "(\"squad_with1types_conquest\" side(fib) period(early) min_stage(1) max_stage(99) name(fib_spr_1_20) c1(fib_tankman:2) vehicle(s2g_spr_1_b_20mm_native_playable))"
+    }
+  ],
+  "research": [
+    {
+      "node_id": "fib_rifle_squad(fib)",
+      "unlock_id": "fib_rifle_squad(fib)",
+      "costs": 1,
+      "prerequisites": [],
+      "x": 0,
+      "y": 2,
+      "raw_entry": "{\"fib_rifle_squad(fib)\" requires \"\" costs 1 position 0 2}"
+    },
+    {
+      "node_id": "fib_engineer_team(fib)",
+      "unlock_id": "fib_engineer_team(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 2,
+      "y": 3,
+      "raw_entry": "{\"fib_engineer_team(fib)\" requires \"fib_rifle_squad(fib)\" costs 1 position 2 3}"
+    },
+    {
+      "node_id": "fib_support_squad(fib)",
+      "unlock_id": "fib_support_squad(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 4,
+      "y": 2,
+      "raw_entry": "{\"fib_support_squad(fib)\" requires \"fib_rifle_squad(fib)\" costs 1 position 4 2}"
+    },
+    {
+      "node_id": "fib_assault_squad(fib)",
+      "unlock_id": "fib_assault_squad(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 6,
+      "y": 3,
+      "raw_entry": "{\"fib_assault_squad(fib)\" requires \"fib_rifle_squad(fib)\" costs 2 position 6 3}"
+    },
+    {
+      "node_id": "fib_at_team(fib)",
+      "unlock_id": "fib_at_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 8,
+      "y": 2,
+      "raw_entry": "{\"fib_at_team(fib)\" requires \"fib_rifle_squad(fib)\" costs 2 position 8 2}"
+    },
+    {
+      "node_id": "fib_at_miner_team(fib)",
+      "unlock_id": "fib_at_miner_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_engineer_team(fib)"
+      ],
+      "x": 10,
+      "y": 3,
+      "raw_entry": "{\"fib_at_miner_team(fib)\" requires \"fib_engineer_team(fib)\" costs 2 position 10 3}"
+    },
+    {
+      "node_id": "fib_sniper_team(fib)",
+      "unlock_id": "fib_sniper_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 12,
+      "y": 2,
+      "raw_entry": "{\"fib_sniper_team(fib)\" requires \"fib_rifle_squad(fib)\" costs 2 position 12 2}"
+    },
+    {
+      "node_id": "fib_grenadier_team(fib)",
+      "unlock_id": "fib_grenadier_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 14,
+      "y": 3,
+      "raw_entry": "{\"fib_grenadier_team(fib)\" requires \"fib_rifle_squad(fib)\" costs 2 position 14 3}"
+    },
+    {
+      "node_id": "fib_radio_team(fib)",
+      "unlock_id": "fib_radio_team(fib)",
+      "costs": 2,
+      "prerequisites": [
+        "fib_support_squad(fib)"
+      ],
+      "x": 16,
+      "y": 2,
+      "raw_entry": "{\"fib_radio_team(fib)\" requires \"fib_support_squad(fib)\" costs 2 position 16 2}"
+    },
+    {
+      "node_id": "fib_flamethrower_team(fib)",
+      "unlock_id": "fib_flamethrower_team(fib)",
+      "costs": 3,
+      "prerequisites": [
+        "fib_assault_squad(fib)"
+      ],
+      "x": 18,
+      "y": 3,
+      "raw_entry": "{\"fib_flamethrower_team(fib)\" requires \"fib_assault_squad(fib)\" costs 3 position 18 3}"
+    },
+    {
+      "node_id": "fib_crew_team(fib)",
+      "unlock_id": "fib_crew_team(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_rifle_squad(fib)"
+      ],
+      "x": 20,
+      "y": 2,
+      "raw_entry": "{\"fib_crew_team(fib)\" requires \"fib_rifle_squad(fib)\" costs 1 position 20 2}"
+    },
+    {
+      "node_id": "fib_tank_crew(fib)",
+      "unlock_id": "fib_tank_crew(fib)",
+      "costs": 1,
+      "prerequisites": [
+        "fib_crew_team(fib)"
+      ],
+      "x": 22,
+      "y": 3,
+      "raw_entry": "{\"fib_tank_crew(fib)\" requires \"fib_crew_team(fib)\" costs 1 position 22 3}"
+    },
+    {
+      "node_id": "fib_spr_1_mg(fib)",
+      "unlock_id": "fib_spr_1_mg(fib)",
+      "costs": 1,
+      "prerequisites": [],
+      "x": 24,
+      "y": 2,
+      "raw_entry": "{\"fib_spr_1_mg(fib)\" requires \"\" costs 1 position 24 2}"
+    },
+    {
+      "node_id": "fib_spr_1_20(fib)",
+      "unlock_id": "fib_spr_1_20(fib)",
+      "costs": 4,
+      "prerequisites": [
+        "fib_spr_1_mg_fib",
+        "SPR-1_mg(fib)"
+      ],
+      "x": 26,
+      "y": 2,
+      "raw_entry": "{\"fib_spr_1_20(fib)\" requires \"fib_spr_1_mg_fib SPR-1_mg(fib)\" costs 4 position 26 2}"
+    }
+  ],
+  "localization": [
+    {
+      "context": "desc/human/mp/fib/early/fib_anti_tank",
+      "english": "Antichar",
+      "french": "Antichar"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_assault",
+      "english": "Assaut",
+      "french": "Assaut"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_at_miner",
+      "english": "Mineur antichar",
+      "french": "Mineur antichar"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_crew",
+      "english": "Equipage",
+      "french": "Equipage"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_engineer",
+      "english": "Ingenieur",
+      "french": "Ingenieur"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_flamethrower",
+      "english": "Lance-flammes",
+      "french": "Lance-flammes"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_grenadier",
+      "english": "Grenadier",
+      "french": "Grenadier"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_leader",
+      "english": "Chef de squad",
+      "french": "Chef de squad"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_machinegunner",
+      "english": "Mitrailleur",
+      "french": "Mitrailleur"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_medic",
+      "english": "Medecin",
+      "french": "Medecin"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_radio_operator",
+      "english": "Operateur radio",
+      "french": "Operateur radio"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_rifleman",
+      "english": "Fusilier",
+      "french": "Fusilier"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_sniper",
+      "english": "Tireur de precision",
+      "french": "Tireur de precision"
+    },
+    {
+      "context": "desc/human/mp/fib/early/fib_tankman",
+      "english": "Tankiste",
+      "french": "Tankiste"
+    },
+    {
+      "context": "desc/squad/fib_assault_squad(fib)",
+      "english": "Groupe d'assaut",
+      "french": "Groupe d'assaut"
+    },
+    {
+      "context": "desc/squad/fib_at_miner_team(fib)",
+      "english": "Equipe de mines antichar",
+      "french": "Equipe de mines antichar"
+    },
+    {
+      "context": "desc/squad/fib_at_team(fib)",
+      "english": "Equipe antichar",
+      "french": "Equipe antichar"
+    },
+    {
+      "context": "desc/squad/fib_crew_team(fib)",
+      "english": "Equipage de vehicule",
+      "french": "Equipage de vehicule"
+    },
+    {
+      "context": "desc/squad/fib_engineer_team(fib)",
+      "english": "Equipe d'ingenieurs",
+      "french": "Equipe d'ingenieurs"
+    },
+    {
+      "context": "desc/squad/fib_flamethrower_team(fib)",
+      "english": "Equipe lance-flammes",
+      "french": "Equipe lance-flammes"
+    },
+    {
+      "context": "desc/squad/fib_grenadier_team(fib)",
+      "english": "Equipe de grenadiers",
+      "french": "Equipe de grenadiers"
+    },
+    {
+      "context": "desc/squad/fib_radio_team(fib)",
+      "english": "Equipe de commandement radio",
+      "french": "Equipe de commandement radio"
+    },
+    {
+      "context": "desc/squad/fib_rifle_squad(fib)",
+      "english": "Groupe de fusiliers",
+      "french": "Groupe de fusiliers"
+    },
+    {
+      "context": "desc/squad/fib_sniper_team(fib)",
+      "english": "Equipe de tireurs de precision",
+      "french": "Equipe de tireurs de precision"
+    },
+    {
+      "context": "desc/squad/fib_spr_1_20(fib)",
+      "english": "SPR-120mm",
+      "french": "SPR-120mm"
+    },
+    {
+      "context": "desc/squad/fib_spr_1_mg(fib)",
+      "english": "SPR-1 MG",
+      "french": "SPR-1 MG"
+    },
+    {
+      "context": "desc/squad/fib_support_squad(fib)",
+      "english": "Groupe de soutien",
+      "french": "Groupe de soutien"
+    },
+    {
+      "context": "desc/squad/fib_tank_crew(fib)",
+      "english": "Equipage de char",
+      "french": "Equipage de char"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_allround",
+      "english": "All-Round",
+      "french": "All-Round"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_defensive",
+      "english": "Defensive",
+      "french": "Defensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_irregular",
+      "english": "Irregular",
+      "french": "Irregular"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_offensive",
+      "english": "Offensive",
+      "french": "Offensive"
+    },
+    {
+      "context": "mp/lobby/doctrine/early_fib_support",
+      "english": "Support",
+      "french": "Support"
+    }
+  ],
+  "manual_weapon_ammo_links": {},
+  "resource_category_overrides": {},
+  "export_options": {
+    "integrate_custom_resources": false,
+    "create_backups": true,
+    "write_preview_first": true
+  },
+  "export_path": ""
+}
