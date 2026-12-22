@@ -1,0 +1,43 @@
+﻿FACTION CREATOR   /   GATES OF HELL
+Interface v2 pour Windows x64 • 21 décembre 2026
+
+DÉMARRER
+Fermez la version précédente, puis double-cliquez sur FactionCreatorLauncher.exe. Vous pouvez copier ce seul fichier à la racine du projet. Les sources et licences sont jointes pour la maintenance et la distribution. L’exécutable local est non signé.
+
+Windows 11 x64 testé. Le lanceur intègre Python 3.12.9, Qt, PySide6 Essentials et Shiboken 6.11.1. La compilation utilise PyInstaller 6.22.3. Il faut un profil Windows et un dossier temporaire accessibles en écriture. Aucun serveur local, terminal, port réseau ou téléchargement au lancement. Les ressources de Gates of Hell restent sur votre ordinateur.
+
+PREMIÈRE FACTION
+1. Dans Projet, vérifiez le dossier du jeu. Si nécessaire, utilisez Détecter Steam ou Parcourir. Cliquez sur Analyser et continuer. L’analyse peut prendre plusieurs secondes.
+2. Dans Faction, remplacez « Nouvelle faction » par le nom souhaité. L’identifiant se remplit à la saisie. Choisissez un modèle et au moins une période. Les réglages facultatifs sont repliés.
+3. Dans Escarmouche, cliquez sur Remplir automatiquement. Vérifiez la sélection, puis cliquez sur Générer et vérifier. Les outils de personnalisation sont disponibles à tout moment. Appliquez vos modifications avant de créer ou de retirer d’autres éléments.
+4. Dans Vérifier et exporter, double-cliquez sur une erreur pour rejoindre la section concernée. Choisissez un dossier réservé au mod. Consultez l’aperçu puis utilisez Exporter le mod.
+
+Ctrl+S conserve le projet modifiable au format .gohfaction.json. L’export crée les fichiers destinés au jeu. Ctrl+O rouvre un projet. F1 affiche le guide. En cas de déplacement sur un autre ordinateur, vérifiez les chemins des sources et de destination.
+
+DIAGNOSTIC ET MODIFICATIONS
+• Projet. Les sources, le journal et l’export se mélangeaient. L’accueil montre l’installation détectée et la progression. Le journal et les mods se déplient sur demande. L’analyse du catalogue se déroule en arrière-plan.
+• Faction. Les codes internes occupaient la même place que les choix essentiels. Le nom, l’identifiant, le modèle et les périodes sont regroupés. Les erreurs sont signalées dès la saisie. Un aperçu du drapeau reflète la couleur.
+• Escarmouche. Les armes disponibles et retenues sont séparées par période. Les listes, véhicules et résumé sont regroupés sous des onglets. Les actions de remplacement demandent confirmation.
+• Catalogue. La recherche attend une courte pause de saisie. Le nombre de résultats et la fiche de la ressource accompagnent les filtres.
+• Soldats et escouades. Les longues fiches ont été divisées en onglets. Recherche par nom, sélection de profil, composition, inventaire et aperçu sont accessibles dans la même section.
+• Multijoueur, doctrines et traductions. Les tableaux se filtrent. Les actions nécessitant une sélection sont contextualisées. Les doctrines se rechargent après une génération ou une ouverture. Annuler restaure une escouade supprimée en une seule action, avec ses données associées.
+• Vérification et export. Le dossier, le contrôle, les compteurs cliquables et l’aperçu sont réunis. L’éditeur avertit avant d’écrire dans un dossier non vide et refuse les principaux emplacements du jeu configuré. Utilisez toujours un dossier dédié.
+
+La barre latérale permet de sortir du parcours guidé. Elle se réduit à des icônes avec infobulles sur les petites fenêtres. L’illustration d’accueil a été créée pour cette interface. Les pictogrammes sont dessinés en SVG. Aucun fichier graphique du jeu n’est distribué.
+
+VÉRIFICATIONS
+• EXE final ouvert par double-clic dans l’Explorateur Windows. Installation Steam détectée. Accueil et page Faction contrôlés. Un second double-clic a ramené la même fenêtre sur la section en cours. Après fermeture par la croix, un nouveau double-clic a ouvert une nouvelle fenêtre.
+• 97 tests réussis, dont les 92 tests précédents. Vérification des connexions des boutons, des dix sections, des saisies invalides, de la protection du dossier du jeu, du refus d’écrasement, de la confirmation de suppression et de l’annulation.
+• Ouverture d’une copie du projet d’exemple ager_demo, édition, annulation de fermeture, puis fermeture avec sauvegarde. Création manuelle d’un soldat et d’une escouade, multijoueur, duplication de doctrine et modification d’une traduction.
+• Rendu Windows contrôlé à 820 × 550, 1 024 × 680 et 1 320 × 820. Navigation également testée à 1 600 × 900. Les petits écrans utilisent un défilement vertical. Les grands tableaux restent défilables horizontalement.
+• Parcours Qt sur les données Steam locales avec un profil de test. 18 589 fichiers analysés et 29 596 ressources. Recherche « rifle » avec 3 149 résultats. Deux remplissages identiques pour le modèle ger, soit 17 armes au début, 26 au milieu et 21 en fin de guerre. Ajout individuel supplémentaire vérifié.
+• Faction de test créée puis renommée, enregistrée, fermée et rechargée. 42 soldats, 33 escouades, 33 entrées multijoueurs et 3 doctrines. Aucune erreur bloquante. Aperçu de 104 fichiers puis 104 écrits dans un dossier de test séparé.
+• Les tests de parcours utilisent le code Qt livré, avec des dialogues de fichiers automatisés et des sorties temporaires. Un premier essai de mesure avec attente bloquante a expiré. Le traitement des événements Qt pendant l’attente a permis de répéter le parcours complet. Aucun test de partie dans Gates of Hell ni essai avec un débutant extérieur. Les contrôles de connexion ne couvrent pas chaque combinaison de mods et de commandes.
+
+RESTAURATION
+La livraison est séparée du dépôt d’origine. Les trois fichiers de la mission 1 ont été sauvegardés avant le travail. La v1 reste directement dans le répertoire outputs, au-dessus du sous-dossier FactionCreator_v2. Fermez la v2 puis relancez l’ancien exécutable pour revenir à la v1. Si vous avez remplacé l’EXE dans votre projet, recopiez l’ancien à sa place. Conservez vos projets et vos mods.
+
+Les modules métier, la génération, les formats et les correctifs de remplissage automatique de la v1 sont inchangés. Aucun fichier d’origine du jeu n’a été modifié. Le ZIP des sources contient les anciens fichiers modifiés dans Sauvegarde_v1 et les instructions de reconstruction. Un retour à la v1 ne supprime pas les fichiers exportés.
+
+SHA-256 de FactionCreatorLauncher.exe
+4b9940883a332964f3cc0957e44f0b8ff512704e5cdb1782ab51e994fab51891
